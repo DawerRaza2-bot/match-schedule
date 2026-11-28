@@ -640,7 +640,7 @@
     "id": "vriitya-aravind-16Q",
     "fullName": "Vriitya Aravind",
     "shortName": "V Aravind",
-    "role": "Wicket-keeper",
+    "role": "Batter",
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/16Q.png",
@@ -876,12 +876,12 @@
     "shortName": "P Salt",
     "role": "Batter",
     "isCaptain": false,
-    "isWicketkeeper": false,
+    "isWicketkeeper": true,
     "vector": "https://cricketvectors.akamaized.net/players/org/1CU.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/M4.png",
-    "jerseyCode": "M4",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/S.png",
+    "jerseyCode": "S",
     "profileUrl": "https://crex.com/player/philip-salt-1CU",
-    "teamCode": "DC"
+    "teamCode": "ENG"
   },
   "raizal-nadir-IBW": {
     "id": "raizal-nadir-IBW",
@@ -900,7 +900,7 @@
     "id": "nicholas-pooran-B6",
     "fullName": "Nicholas Pooran",
     "shortName": "N Pooran",
-    "role": "Batter",
+    "role": "Wicket-keeper",
     "isCaptain": false,
     "isWicketkeeper": true,
     "vector": "https://cricketvectors.akamaized.net/players/org/B6.png",
@@ -1073,10 +1073,10 @@
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/1C3.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/M4.png",
-    "jerseyCode": "M4",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/S.png",
+    "jerseyCode": "S",
     "profileUrl": "https://crex.com/player/luke-wood-1C3",
-    "teamCode": "DC"
+    "teamCode": "ENG"
   },
   "kudzai-maunze-8R3": {
     "id": "kudzai-maunze-8R3",
@@ -1693,7 +1693,7 @@
     "id": "andries-gous-1FX",
     "fullName": "Andries Gous",
     "shortName": "A Gous",
-    "role": "Wicket-keeper",
+    "role": "Batter",
     "isCaptain": false,
     "isWicketkeeper": true,
     "vector": "https://cricketvectors.akamaized.net/players/org/1FX.png",
@@ -1957,10 +1957,10 @@
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/4QQ.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/65.png",
-    "jerseyCode": "65",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/TG.png",
+    "jerseyCode": "TG",
     "profileUrl": "https://crex.com/player/mohammad-taha-4QQ",
-    "teamCode": "KARW"
+    "teamCode": "KARB"
   },
   "babar-azam-F2": {
     "id": "babar-azam-F2",
@@ -1970,10 +1970,10 @@
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/F2.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/M2.png",
-    "jerseyCode": "M2",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/61.png",
+    "jerseyCode": "61",
     "profileUrl": "https://crex.com/player/babar-azam-F2",
-    "teamCode": "DV"
+    "teamCode": "LAHW"
   },
   "saud-shakeel-4QP": {
     "id": "saud-shakeel-4QP",
@@ -2330,7 +2330,7 @@
     "id": "aneurin-donald-1HU",
     "fullName": "Aneurin Donald",
     "shortName": "A Donald",
-    "role": "Wicket-keeper",
+    "role": "Batter",
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/1HU.png",
@@ -4410,7 +4410,7 @@
     "id": "jordan-cox-19S",
     "fullName": "Jordan Cox",
     "shortName": "J Cox",
-    "role": "Wicket-keeper",
+    "role": "Batter",
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/19S.png",
@@ -5021,7 +5021,7 @@
     "id": "anuj-rawat-1DA",
     "fullName": "Anuj Rawat",
     "shortName": "A Rawat",
-    "role": "Batter",
+    "role": "Wicket-keeper",
     "isCaptain": false,
     "isWicketkeeper": true,
     "vector": "https://cricketvectors.akamaized.net/players/org/1DA.png",
@@ -5060,7 +5060,7 @@
     "id": "tejasvi-dahiya-EOT",
     "fullName": "Tejasvi Dahiya",
     "shortName": "T Dahiya",
-    "role": "Batter",
+    "role": "Wicket-keeper",
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/EOT.png",
@@ -5113,13 +5113,13 @@
     "fullName": "Ayush Badoni",
     "shortName": "A Badoni",
     "role": "Batter",
-    "isCaptain": false,
+    "isCaptain": true,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/5P9.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/6S.png",
-    "jerseyCode": "6S",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/GO.png",
+    "jerseyCode": "GO",
     "profileUrl": "https://crex.com/player/ayush-badoni-5P9",
-    "teamCode": "IND-A"
+    "teamCode": "DEL"
   },
   "harshit-rana-8OH": {
     "id": "harshit-rana-8OH",
@@ -5129,10 +5129,10 @@
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/8OH.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/6S.png",
-    "jerseyCode": "6S",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/GO.png",
+    "jerseyCode": "GO",
     "profileUrl": "https://crex.com/player/harshit-rana-8OH",
-    "teamCode": "IND-A"
+    "teamCode": "DEL"
   },
   "digvesh-singh-rathi-EOS": {
     "id": "digvesh-singh-rathi-EOS",
@@ -6984,7 +6984,7 @@
     "id": "salil-arora-7D0",
     "fullName": "Salil Arora",
     "shortName": "S Arora",
-    "role": "Batter",
+    "role": "Wicket-keeper",
     "isCaptain": false,
     "isWicketkeeper": true,
     "vector": "https://cricketvectors.akamaized.net/players/org/7D0.png",
@@ -6997,14 +6997,14 @@
     "id": "prabhsimran-singh-EN",
     "fullName": "Prabhsimran Singh",
     "shortName": "P Singh",
-    "role": "Batter",
+    "role": "Wicket-keeper",
     "isCaptain": false,
-    "isWicketkeeper": true,
+    "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/EN.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/6S.png",
-    "jerseyCode": "6S",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/HC.png",
+    "jerseyCode": "HC",
     "profileUrl": "https://crex.com/player/prabhsimran-singh-EN",
-    "teamCode": "IND-A"
+    "teamCode": "PUN"
   },
   "ramandeep-singh-5JX": {
     "id": "ramandeep-singh-5JX",
@@ -7998,9 +7998,9 @@
     "id": "divyansh-saxena-16A",
     "fullName": "Divyansh Saxena",
     "shortName": "D Saxena",
-    "role": "Batter",
+    "role": "Wicket-keeper",
     "isCaptain": false,
-    "isWicketkeeper": false,
+    "isWicketkeeper": true,
     "vector": "https://cricketvectors.akamaized.net/players/org/16A.png",
     "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/GP.png",
     "jerseyCode": "GP",
@@ -8167,9 +8167,9 @@
     "id": "hardik-tamore-5PW",
     "fullName": "Hardik Tamore",
     "shortName": "H Tamore",
-    "role": "Batter",
+    "role": "Wicket-keeper",
     "isCaptain": false,
-    "isWicketkeeper": true,
+    "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/5PW.png",
     "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/GP.png",
     "jerseyCode": "GP",
@@ -12942,10 +12942,10 @@
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/10Z.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/1LW.png",
-    "jerseyCode": "1LW",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/62.png",
+    "jerseyCode": "62",
     "profileUrl": "https://crex.com/player/iftikhar-ahmed-10Z",
-    "teamCode": "BL"
+    "teamCode": "PRB"
   },
   "faheem-ashraf-HT": {
     "id": "faheem-ashraf-HT",
@@ -13146,7 +13146,7 @@
     "id": "joe-clarke-1C6",
     "fullName": "Joe Clarke",
     "shortName": "J Clarke",
-    "role": "Wicket-keeper",
+    "role": "Batter",
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/1C6.png",
@@ -13332,10 +13332,10 @@
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/DA7.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/RJ.png",
-    "jerseyCode": "RJ",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/TM.png",
+    "jerseyCode": "TM",
     "profileUrl": "https://crex.com/player/ali-raza-DA7",
-    "teamCode": "PAK-A"
+    "teamCode": "SRB"
   },
   "chris-green-1SA": {
     "id": "chris-green-1SA",
@@ -13419,7 +13419,7 @@
     "id": "kusal-perera-FD",
     "fullName": "Kusal Perera",
     "shortName": "K Perera",
-    "role": "Batter",
+    "role": "Wicket-keeper",
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/FD.png",
@@ -13874,7 +13874,7 @@
     "id": "kate-maree-pelle-B7Q",
     "fullName": "Kate Maree Pelle",
     "shortName": "K M Pelle",
-    "role": "Wicket-keeper",
+    "role": "Batter",
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/B7Q.png",
@@ -13913,7 +13913,7 @@
     "id": "heather-graham-364",
     "fullName": "Heather Graham",
     "shortName": "H Graham",
-    "role": "Batter",
+    "role": "All Rounder",
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/364.png",
@@ -14134,7 +14134,7 @@
     "id": "ines-mckeon-BM1",
     "fullName": "Ines McKeon",
     "shortName": "I McKeon",
-    "role": "Wicket-keeper",
+    "role": "Batter",
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/BM1.png",
@@ -14147,7 +14147,7 @@
     "id": "beth-mooney-PV",
     "fullName": "Beth Mooney",
     "shortName": "B Mooney",
-    "role": "Wicket-keeper",
+    "role": "Batter",
     "isCaptain": true,
     "isWicketkeeper": true,
     "vector": "https://cricketvectors.akamaized.net/players/org/PV.png",
@@ -14251,7 +14251,7 @@
     "id": "chloe-ainsworth-B1Z",
     "fullName": "Chloe Ainsworth",
     "shortName": "C Ainsworth",
-    "role": "All Rounder",
+    "role": "Bowler",
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/B1Z.png",
@@ -14290,14 +14290,14 @@
     "id": "parvez-hossain-emon-165",
     "fullName": "Parvez Hossain Emon",
     "shortName": "P H Emon",
-    "role": "Batter",
+    "role": "Wicket-keeper",
     "isCaptain": false,
-    "isWicketkeeper": true,
+    "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/165.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/PX.png",
-    "jerseyCode": "PX",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/W.png",
+    "jerseyCode": "W",
     "profileUrl": "https://crex.com/player/parvez-hossain-emon-165",
-    "teamCode": "BAN-A"
+    "teamCode": "BAN"
   },
   "iftakhar-hossain-7KZ": {
     "id": "iftakhar-hossain-7KZ",
@@ -14333,10 +14333,10 @@
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/1CO.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/PX.png",
-    "jerseyCode": "PX",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/W.png",
+    "jerseyCode": "W",
     "profileUrl": "https://crex.com/player/yasir-ali-1CO",
-    "teamCode": "BAN-A"
+    "teamCode": "BAN"
   },
   "sabbir-rahman-H2": {
     "id": "sabbir-rahman-H2",
@@ -15736,23 +15736,23 @@
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/5ZZ.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/RJ.png",
-    "jerseyCode": "RJ",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/61.png",
+    "jerseyCode": "61",
     "profileUrl": "https://crex.com/player/ahmed-daniyal-5ZZ",
-    "teamCode": "PAK-A"
+    "teamCode": "LAHW"
   },
   "abdul-samad-CMY": {
     "id": "abdul-samad-CMY",
     "fullName": "Abdul Samad",
     "shortName": "A Samad",
     "role": "Batter",
-    "isCaptain": true,
+    "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/CMY.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/RJ.png",
-    "jerseyCode": "RJ",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/SW.png",
+    "jerseyCode": "SW",
     "profileUrl": "https://crex.com/player/abdul-samad-CMY",
-    "teamCode": "PAK-A"
+    "teamCode": "FAIS"
   },
   "akif-javed-1CX": {
     "id": "akif-javed-1CX",
@@ -15762,10 +15762,10 @@
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/1CX.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/RJ.png",
-    "jerseyCode": "RJ",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/64.png",
+    "jerseyCode": "64",
     "profileUrl": "https://crex.com/player/akif-javed-1CX",
-    "teamCode": "PAK-A"
+    "teamCode": "FATA"
   },
   "danish-aziz-3EL": {
     "id": "danish-aziz-3EL",
@@ -15775,10 +15775,10 @@
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/3EL.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/RJ.png",
-    "jerseyCode": "RJ",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/TG.png",
+    "jerseyCode": "TG",
     "profileUrl": "https://crex.com/player/danish-aziz-3EL",
-    "teamCode": "PAK-A"
+    "teamCode": "KARB"
   },
   "farhan-yousaf-9LW": {
     "id": "farhan-yousaf-9LW",
@@ -15814,10 +15814,10 @@
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/4NA.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/RJ.png",
-    "jerseyCode": "RJ",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/66.png",
+    "jerseyCode": "66",
     "profileUrl": "https://crex.com/player/hasan-nawaz-4NA",
-    "teamCode": "PAK-A"
+    "teamCode": "ISLR"
   },
   "muhammad-imran-randhawa-6C7": {
     "id": "muhammad-imran-randhawa-6C7",
@@ -15840,10 +15840,10 @@
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/7MY.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/1LW.png",
-    "jerseyCode": "1LW",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/62.png",
+    "jerseyCode": "62",
     "profileUrl": "https://crex.com/player/maaz-sadaqat-7MY",
-    "teamCode": "BL"
+    "teamCode": "PRB"
   },
   "mohammad-hasnain-ZP": {
     "id": "mohammad-hasnain-ZP",
@@ -15862,14 +15862,14 @@
     "id": "rohail-nazir-18U",
     "fullName": "Rohail Nazir",
     "shortName": "R Nazir",
-    "role": "Batter",
+    "role": "Wicket-keeper",
     "isCaptain": false,
     "isWicketkeeper": true,
     "vector": "https://cricketvectors.akamaized.net/players/org/18U.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/RJ.png",
-    "jerseyCode": "RJ",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/66.png",
+    "jerseyCode": "66",
     "profileUrl": "https://crex.com/player/rohail-nazir-18U",
-    "teamCode": "PAK-A"
+    "teamCode": "ISLR"
   },
   "saad-masood-9MG": {
     "id": "saad-masood-9MG",
@@ -15902,13 +15902,13 @@
     "fullName": "Shamyl Hussain",
     "shortName": "S Hussain",
     "role": "Batter",
-    "isCaptain": false,
+    "isCaptain": true,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/9MH.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/RJ.png",
-    "jerseyCode": "RJ",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/66.png",
+    "jerseyCode": "66",
     "profileUrl": "https://crex.com/player/shamyl-hussain-9MH",
-    "teamCode": "PAK-A"
+    "teamCode": "ISLR"
   },
   "basil-hameed-3DW": {
     "id": "basil-hameed-3DW",
@@ -17712,10 +17712,10 @@
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/2OT.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/69.png",
-    "jerseyCode": "69",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/IE.png",
+    "jerseyCode": "IE",
     "profileUrl": "https://crex.com/player/donovan-ferreira-2OT",
-    "teamCode": "TIT"
+    "teamCode": "SA-A"
   },
   "simon-harmer-1BP": {
     "id": "simon-harmer-1BP",
@@ -17764,10 +17764,10 @@
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/DD.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/69.png",
-    "jerseyCode": "69",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/P.png",
+    "jerseyCode": "P",
     "profileUrl": "https://crex.com/player/lungi-ngidi-DD",
-    "teamCode": "TIT"
+    "teamCode": "SA"
   },
   "matthew-de-villiers-HF3": {
     "id": "matthew-de-villiers-HF3",
@@ -17803,10 +17803,10 @@
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/CMI.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/6C.png",
-    "jerseyCode": "6C",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/IE.png",
+    "jerseyCode": "IE",
     "profileUrl": "https://crex.com/player/modiri-litheko-CMI",
-    "teamCode": "WAR"
+    "teamCode": "SA-A"
   },
   "sibonelo-makhanya-1F5": {
     "id": "sibonelo-makhanya-1F5",
@@ -17855,10 +17855,10 @@
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/8II.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/6C.png",
-    "jerseyCode": "6C",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/P.png",
+    "jerseyCode": "P",
     "profileUrl": "https://crex.com/player/jordan-hermann-8II",
-    "teamCode": "WAR"
+    "teamCode": "SA"
   },
   "sinethemba-qeshile-YO": {
     "id": "sinethemba-qeshile-YO",
@@ -17868,10 +17868,10 @@
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/YO.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/69.png",
-    "jerseyCode": "69",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/P.png",
+    "jerseyCode": "P",
     "profileUrl": "https://crex.com/player/sinethemba-qeshile-YO",
-    "teamCode": "TIT"
+    "teamCode": "SA"
   },
   "rudi-second-1DD": {
     "id": "rudi-second-1DD",
@@ -18037,10 +18037,10 @@
     "isCaptain": true,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/HC.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/6A.png",
-    "jerseyCode": "6A",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/P.png",
+    "jerseyCode": "P",
     "profileUrl": "https://crex.com/player/keshav-maharaj-HC",
-    "teamCode": "DOL"
+    "teamCode": "SA"
   },
   "tristan-luus-COV": {
     "id": "tristan-luus-COV",
@@ -18102,10 +18102,10 @@
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/1EJ.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/J7.png",
-    "jerseyCode": "J7",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/P.png",
+    "jerseyCode": "P",
     "profileUrl": "https://crex.com/player/tony-de-zorzi-1EJ",
-    "teamCode": "WP"
+    "teamCode": "SA"
   },
   "gavin-kaplan-882": {
     "id": "gavin-kaplan-882",
@@ -18517,10 +18517,10 @@
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/14U.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/6E.png",
-    "jerseyCode": "6E",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/IE.png",
+    "jerseyCode": "IE",
     "profileUrl": "https://crex.com/player/tiaan-van-vuuren-14U",
-    "teamCode": "KNG"
+    "teamCode": "SA-A"
   },
   "jhedli-van-briesies-73P": {
     "id": "jhedli-van-briesies-73P",
@@ -18959,10 +18959,10 @@
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/5XY.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/6D.png",
-    "jerseyCode": "6D",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/IE.png",
+    "jerseyCode": "IE",
     "profileUrl": "https://crex.com/player/mitchell-van-buuren-5XY",
-    "teamCode": "LIO"
+    "teamCode": "SA-A"
   },
   "zubayr-hamza-HJ": {
     "id": "zubayr-hamza-HJ",
@@ -19011,10 +19011,10 @@
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/73R.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/6D.png",
-    "jerseyCode": "6D",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/IE.png",
+    "jerseyCode": "IE",
     "profileUrl": "https://crex.com/player/codi-ethan-yusuf-73R",
-    "teamCode": "LIO"
+    "teamCode": "SA-A"
   },
   "wiaan-mulder-OO": {
     "id": "wiaan-mulder-OO",
@@ -19033,14 +19033,14 @@
     "id": "connor-esterhuizen-8NA",
     "fullName": "Connor Esterhuizen",
     "shortName": "C Esterhuizen",
-    "role": "Batter",
+    "role": "Wicket-keeper",
     "isCaptain": false,
-    "isWicketkeeper": true,
+    "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/8NA.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/6D.png",
-    "jerseyCode": "6D",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/IE.png",
+    "jerseyCode": "IE",
     "profileUrl": "https://crex.com/player/connor-esterhuizen-8NA",
-    "teamCode": "LIO"
+    "teamCode": "SA-A"
   },
   "wandile-makwetu-1FY": {
     "id": "wandile-makwetu-1FY",
@@ -19076,10 +19076,10 @@
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/751.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/6D.png",
-    "jerseyCode": "6D",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/IE.png",
+    "jerseyCode": "IE",
     "profileUrl": "https://crex.com/player/nqaba-peter-751",
-    "teamCode": "LIO"
+    "teamCode": "SA-A"
   },
   "siya-plaatjie-8MV": {
     "id": "siya-plaatjie-8MV",
@@ -21260,10 +21260,10 @@
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/9I9.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/M2.png",
-    "jerseyCode": "M2",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/61.png",
+    "jerseyCode": "61",
     "profileUrl": "https://crex.com/player/hunain-shah-9I9",
-    "teamCode": "DV"
+    "teamCode": "LAHW"
   },
   "noman-ali-3FS": {
     "id": "noman-ali-3FS",
@@ -21295,14 +21295,14 @@
     "id": "hamza-zahoor-MAZ",
     "fullName": "Hamza Zahoor",
     "shortName": "H Zahoor",
-    "role": "Batter",
+    "role": "Wicket-keeper",
     "isCaptain": false,
-    "isWicketkeeper": true,
+    "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/MAZ.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/63.png",
-    "jerseyCode": "63",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/61.png",
+    "jerseyCode": "61",
     "profileUrl": "https://crex.com/player/hamza-zahoor-MAZ",
-    "teamCode": "LAHB"
+    "teamCode": "LAHW"
   },
   "aliyan-salman-PYL": {
     "id": "aliyan-salman-PYL",
@@ -24367,10 +24367,10 @@
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/FPN.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/TJ.png",
-    "jerseyCode": "TJ",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/SW.png",
+    "jerseyCode": "SW",
     "profileUrl": "https://crex.com/player/shahid-khan-FPN",
-    "teamCode": "DMJ"
+    "teamCode": "FAIS"
   },
   "sajjad-ali-9LS": {
     "id": "sajjad-ali-9LS",
@@ -24532,7 +24532,7 @@
     "id": "thomas-rew-JVN",
     "fullName": "Thomas Rew",
     "shortName": "T Rew",
-    "role": "Wicket-keeper",
+    "role": "Batter",
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/JVN.png",
@@ -24744,10 +24744,10 @@
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/90V.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/M6.png",
-    "jerseyCode": "M6",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/17V.png",
+    "jerseyCode": "17V",
     "profileUrl": "https://crex.com/player/asa-mark-tribe-90V",
-    "teamCode": "MIE"
+    "teamCode": "ENG-A"
   },
   "mohamed-shafeeq-991": {
     "id": "mohamed-shafeeq-991",
@@ -27603,10 +27603,10 @@
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/B3.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/M4.png",
-    "jerseyCode": "M4",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/W.png",
+    "jerseyCode": "W",
     "profileUrl": "https://crex.com/player/mustafizur-rahman-B3",
-    "teamCode": "DC"
+    "teamCode": "BAN"
   },
   "zuhaib-zubair-8KW": {
     "id": "zuhaib-zubair-8KW",
@@ -29483,7 +29483,7 @@
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/1EN.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/P.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/P.png",
     "jerseyCode": "P",
     "profileUrl": "https://crex.com/player/corbin-bosch-1EN",
     "teamCode": "SA"
@@ -29509,7 +29509,7 @@
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/YI.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/P.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/P.png",
     "jerseyCode": "P",
     "profileUrl": "https://crex.com/player/anrich-nortje-YI",
     "teamCode": "SA"
@@ -29535,7 +29535,7 @@
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/14D.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/W.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/W.png",
     "jerseyCode": "W",
     "profileUrl": "https://crex.com/player/towhid-hridoy-14D",
     "teamCode": "BAN"
@@ -29557,11 +29557,11 @@
     "id": "litton-das-31R",
     "fullName": "Litton Das",
     "shortName": "L Das",
-    "role": "Batter",
-    "isCaptain": false,
+    "role": "Wicket-keeper",
+    "isCaptain": true,
     "isWicketkeeper": true,
     "vector": "https://cricketvectors.akamaized.net/players/org/31R.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/W.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/W.png",
     "jerseyCode": "W",
     "profileUrl": "https://crex.com/player/litton-das-31R",
     "teamCode": "BAN"
@@ -29570,11 +29570,11 @@
     "id": "jaker-ali-1KM",
     "fullName": "Jaker Ali",
     "shortName": "J Ali",
-    "role": "Batter",
+    "role": "Wicket-keeper",
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/1KM.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/W.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/W.png",
     "jerseyCode": "W",
     "profileUrl": "https://crex.com/player/jaker-ali-1KM",
     "teamCode": "BAN"
@@ -29587,7 +29587,7 @@
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/14K.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/W.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/W.png",
     "jerseyCode": "W",
     "profileUrl": "https://crex.com/player/tanzid-hasan-14K",
     "teamCode": "BAN"
@@ -29597,10 +29597,10 @@
     "fullName": "Najmul Hossain Shanto",
     "shortName": "N H Shanto",
     "role": "Batter",
-    "isCaptain": true,
+    "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/13J.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/W.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/W.png",
     "jerseyCode": "W",
     "profileUrl": "https://crex.com/player/najmul-hossain-shanto-13J",
     "teamCode": "BAN"
@@ -29609,11 +29609,11 @@
     "id": "mohammad-naim-13I",
     "fullName": "Mohammad Naim",
     "shortName": "M Naim",
-    "role": "Batter",
+    "role": "Wicket-keeper",
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/13I.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/W.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/W.png",
     "jerseyCode": "W",
     "profileUrl": "https://crex.com/player/mohammad-naim-13I",
     "teamCode": "BAN"
@@ -29639,7 +29639,7 @@
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/1CP.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/W.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/W.png",
     "jerseyCode": "W",
     "profileUrl": "https://crex.com/player/mehidy-hasan-miraz-1CP",
     "teamCode": "BAN"
@@ -29678,7 +29678,7 @@
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/KY.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/W.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/W.png",
     "jerseyCode": "W",
     "profileUrl": "https://crex.com/player/taskin-ahmed-KY",
     "teamCode": "BAN"
@@ -29704,7 +29704,7 @@
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/2XP.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/W.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/W.png",
     "jerseyCode": "W",
     "profileUrl": "https://crex.com/player/khaled-ahmed-2XP",
     "teamCode": "BAN"
@@ -29717,7 +29717,7 @@
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/16T.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/W.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/W.png",
     "jerseyCode": "W",
     "profileUrl": "https://crex.com/player/shoriful-islam-16T",
     "teamCode": "BAN"
@@ -30922,14 +30922,14 @@
     "id": "david-bedingham-1G6",
     "fullName": "David Bedingham",
     "shortName": "D Bedingham",
-    "role": "Batter",
+    "role": "Wicket-keeper",
     "isCaptain": false,
-    "isWicketkeeper": false,
+    "isWicketkeeper": true,
     "vector": "https://cricketvectors.akamaized.net/players/org/1G6.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/J7.png",
-    "jerseyCode": "J7",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/IE.png",
+    "jerseyCode": "IE",
     "profileUrl": "https://crex.com/player/david-bedingham-1G6",
-    "teamCode": "WP"
+    "teamCode": "SA-A"
   },
   "valentine-kitime-76A": {
     "id": "valentine-kitime-76A",
@@ -31013,14 +31013,14 @@
     "id": "lhuan-dre-pretorius-CFT",
     "fullName": "Lhuan-dre Pretorius",
     "shortName": "L Pretorius",
-    "role": "Batter",
+    "role": "Wicket-keeper",
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/CFT.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/69.png",
-    "jerseyCode": "69",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/P.png",
+    "jerseyCode": "P",
     "profileUrl": "https://crex.com/player/lhuan-dre-pretorius-CFT",
-    "teamCode": "TIT"
+    "teamCode": "SA"
   },
   "dewald-brevis-769": {
     "id": "dewald-brevis-769",
@@ -31030,10 +31030,10 @@
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/769.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/69.png",
-    "jerseyCode": "69",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/P.png",
+    "jerseyCode": "P",
     "profileUrl": "https://crex.com/player/dewald-brevis-769",
-    "teamCode": "TIT"
+    "teamCode": "SA"
   },
   "rivaldo-moonsamy-5H5": {
     "id": "rivaldo-moonsamy-5H5",
@@ -31056,10 +31056,10 @@
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/5TF.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/69.png",
-    "jerseyCode": "69",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/P.png",
+    "jerseyCode": "P",
     "profileUrl": "https://crex.com/player/duan-jansen-5TF",
-    "teamCode": "TIT"
+    "teamCode": "SA"
   },
   "janco-smit-LVE": {
     "id": "janco-smit-LVE",
@@ -31195,14 +31195,14 @@
     "id": "tristan-stubbs-5ZT",
     "fullName": "Tristan Stubbs",
     "shortName": "T Stubbs",
-    "role": "Batter",
+    "role": "Wicket-keeper",
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/5ZT.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/6C.png",
-    "jerseyCode": "6C",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/P.png",
+    "jerseyCode": "P",
     "profileUrl": "https://crex.com/player/tristan-stubbs-5ZT",
-    "teamCode": "WAR"
+    "teamCode": "SA"
   },
   "senuran-muthusamy-128": {
     "id": "senuran-muthusamy-128",
@@ -31212,10 +31212,10 @@
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/128.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/6C.png",
-    "jerseyCode": "6C",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/IE.png",
+    "jerseyCode": "IE",
     "profileUrl": "https://crex.com/player/senuran-muthusamy-128",
-    "teamCode": "WAR"
+    "teamCode": "SA-A"
   },
   "jason-smith-1G5": {
     "id": "jason-smith-1G5",
@@ -31225,10 +31225,10 @@
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/1G5.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/6A.png",
-    "jerseyCode": "6A",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/IE.png",
+    "jerseyCode": "IE",
     "profileUrl": "https://crex.com/player/jason-smith-1G5",
-    "teamCode": "DOL"
+    "teamCode": "SA-A"
   },
   "andile-simelane-5I3": {
     "id": "andile-simelane-5I3",
@@ -31238,23 +31238,23 @@
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/5I3.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/6A.png",
-    "jerseyCode": "6A",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/IE.png",
+    "jerseyCode": "IE",
     "profileUrl": "https://crex.com/player/andile-simelane-5I3",
-    "teamCode": "DOL"
+    "teamCode": "SA-A"
   },
   "prenelan-subrayen-1FF": {
     "id": "prenelan-subrayen-1FF",
     "fullName": "Prenelan Subrayen",
     "shortName": "P Subrayen",
     "role": "All Rounder",
-    "isCaptain": false,
+    "isCaptain": true,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/1FF.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/6A.png",
-    "jerseyCode": "6A",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/IE.png",
+    "jerseyCode": "IE",
     "profileUrl": "https://crex.com/player/prenelan-subrayen-1FF",
-    "teamCode": "DOL"
+    "teamCode": "SA-A"
   },
   "nqobani-mokoena-DCQ": {
     "id": "nqobani-mokoena-DCQ",
@@ -31264,10 +31264,10 @@
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/DCQ.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/6A.png",
-    "jerseyCode": "6A",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/P.png",
+    "jerseyCode": "P",
     "profileUrl": "https://crex.com/player/nqobani-mokoena-DCQ",
-    "teamCode": "DOL"
+    "teamCode": "SA"
   },
   "okuhle-cele-1FS": {
     "id": "okuhle-cele-1FS",
@@ -31316,10 +31316,10 @@
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/146.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/6D.png",
-    "jerseyCode": "6D",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/P.png",
+    "jerseyCode": "P",
     "profileUrl": "https://crex.com/player/gerald-coetzee-146",
-    "teamCode": "LIO"
+    "teamCode": "SA"
   },
   "bjorn-fortuin-11X": {
     "id": "bjorn-fortuin-11X",
@@ -31329,10 +31329,10 @@
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/11X.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/6D.png",
-    "jerseyCode": "6D",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/P.png",
+    "jerseyCode": "P",
     "profileUrl": "https://crex.com/player/bjorn-fortuin-11X",
-    "teamCode": "LIO"
+    "teamCode": "SA"
   },
   "reeza-hendricks-JF": {
     "id": "reeza-hendricks-JF",
@@ -31377,14 +31377,14 @@
     "id": "rubin-hermann-5M7",
     "fullName": "Rubin Hermann",
     "shortName": "R Hermann",
-    "role": "Batter",
+    "role": "Wicket-keeper",
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/5M7.png",
-    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/JE.png",
-    "jerseyCode": "JE",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/IE.png",
+    "jerseyCode": "IE",
     "profileUrl": "https://crex.com/player/rubin-hermann-5M7",
-    "teamCode": "NWD"
+    "teamCode": "SA-A"
   },
   "william-september-QPX": {
     "id": "william-september-QPX",
@@ -33132,7 +33132,7 @@
     "id": "aashish-mahesh-C2N",
     "fullName": "Aashish Mahesh",
     "shortName": "A Mahesh",
-    "role": "Wicket-keeper",
+    "role": "Batter",
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/C2N.png",
@@ -33431,7 +33431,7 @@
     "id": "sami-khan-7QO",
     "fullName": "Sami Khan",
     "shortName": "S Khan",
-    "role": "Wicket-keeper",
+    "role": "Batter",
     "isCaptain": false,
     "isWicketkeeper": false,
     "vector": "https://cricketvectors.akamaized.net/players/org/7QO.png",
@@ -33699,5 +33699,551 @@
     "jerseyCode": "GW",
     "profileUrl": "https://crex.com/player/chintal-gandhi-60M",
     "teamCode": "BRD"
+  },
+  "taneale-peschel-35X": {
+    "id": "taneale-peschel-35X",
+    "fullName": "Taneale Peschel",
+    "shortName": "T Peschel",
+    "role": "All Rounder",
+    "isCaptain": false,
+    "isWicketkeeper": false,
+    "vector": "https://cricketvectors.akamaized.net/players/org/35X.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/4X.png",
+    "jerseyCode": "4X",
+    "profileUrl": "https://crex.com/player/taneale-peschel-35X",
+    "teamCode": "PRS-W"
+  },
+  "rehan-ahmed-6SV": {
+    "id": "rehan-ahmed-6SV",
+    "fullName": "Rehan Ahmed",
+    "shortName": "R Ahmed",
+    "role": "All Rounder",
+    "isCaptain": false,
+    "isWicketkeeper": false,
+    "vector": "https://cricketvectors.akamaized.net/players/org/6SV.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/17V.png",
+    "jerseyCode": "17V",
+    "profileUrl": "https://crex.com/player/rehan-ahmed-6SV",
+    "teamCode": "ENG-A"
+  },
+  "jasan-jindal-PU2": {
+    "id": "jasan-jindal-PU2",
+    "fullName": "Jasan Jindal",
+    "shortName": "J Jindal",
+    "role": "Batter",
+    "isCaptain": false,
+    "isWicketkeeper": false,
+    "vector": "https://cricketvectors.akamaized.net/players/org/PU2.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/HC.png",
+    "jerseyCode": "HC",
+    "profileUrl": "https://crex.com/player/jasan-jindal-PU2",
+    "teamCode": "PUN"
+  },
+  "hannah-l-baker-6CX": {
+    "id": "hannah-l-baker-6CX",
+    "fullName": "Hannah L Baker",
+    "shortName": "H L Baker",
+    "role": "Bowler",
+    "isCaptain": false,
+    "isWicketkeeper": false,
+    "vector": "https://cricketvectors.akamaized.net/players/org/6CX.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/14D.png",
+    "jerseyCode": "14D",
+    "profileUrl": "https://crex.com/player/hannah-l-baker-6CX",
+    "teamCode": "ENGW-A"
+  },
+  "grace-ballinger-6DE": {
+    "id": "grace-ballinger-6DE",
+    "fullName": "Grace Ballinger",
+    "shortName": "G Ballinger",
+    "role": "Bowler",
+    "isCaptain": false,
+    "isWicketkeeper": false,
+    "vector": "https://cricketvectors.akamaized.net/players/org/6DE.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/14D.png",
+    "jerseyCode": "14D",
+    "profileUrl": "https://crex.com/player/grace-ballinger-6DE",
+    "teamCode": "ENGW-A"
+  },
+  "kira-meghan-chathli-8O4": {
+    "id": "kira-meghan-chathli-8O4",
+    "fullName": "Kira Meghan Chathli",
+    "shortName": "K M Chathli",
+    "role": "Wicket-keeper",
+    "isCaptain": false,
+    "isWicketkeeper": true,
+    "vector": "https://cricketvectors.akamaized.net/players/org/8O4.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/14D.png",
+    "jerseyCode": "14D",
+    "profileUrl": "https://crex.com/player/kira-meghan-chathli-8O4",
+    "teamCode": "ENGW-A"
+  },
+  "tilly-corteen-coleman-DRC": {
+    "id": "tilly-corteen-coleman-DRC",
+    "fullName": "Tilly Corteen-Coleman",
+    "shortName": "T Corteen-Coleman",
+    "role": "Bowler",
+    "isCaptain": false,
+    "isWicketkeeper": false,
+    "vector": "https://cricketvectors.akamaized.net/players/org/DRC.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/14D.png",
+    "jerseyCode": "14D",
+    "profileUrl": "https://crex.com/player/tilly-corteen-coleman-DRC",
+    "teamCode": "ENGW-A"
+  },
+  "lauren-filer-6EP": {
+    "id": "lauren-filer-6EP",
+    "fullName": "Lauren Filer",
+    "shortName": "L Filer",
+    "role": "Bowler",
+    "isCaptain": false,
+    "isWicketkeeper": false,
+    "vector": "https://cricketvectors.akamaized.net/players/org/6EP.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/14D.png",
+    "jerseyCode": "14D",
+    "profileUrl": "https://crex.com/player/lauren-filer-6EP",
+    "teamCode": "ENGW-A"
+  },
+  "jodi-grewcock-8SU": {
+    "id": "jodi-grewcock-8SU",
+    "fullName": "Jodi Grewcock",
+    "shortName": "J Grewcock",
+    "role": "All Rounder",
+    "isCaptain": false,
+    "isWicketkeeper": false,
+    "vector": "https://cricketvectors.akamaized.net/players/org/8SU.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/14D.png",
+    "jerseyCode": "14D",
+    "profileUrl": "https://crex.com/player/jodi-grewcock-8SU",
+    "teamCode": "ENGW-A"
+  },
+  "bess-heath-6E7": {
+    "id": "bess-heath-6E7",
+    "fullName": "Bess Heath",
+    "shortName": "B Heath",
+    "role": "Wicket-keeper",
+    "isCaptain": false,
+    "isWicketkeeper": false,
+    "vector": "https://cricketvectors.akamaized.net/players/org/6E7.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/14D.png",
+    "jerseyCode": "14D",
+    "profileUrl": "https://crex.com/player/bess-heath-6E7",
+    "teamCode": "ENGW-A"
+  },
+  "niamh-holland-6ER": {
+    "id": "niamh-holland-6ER",
+    "fullName": "Niamh Holland",
+    "shortName": "N Holland",
+    "role": "All Rounder",
+    "isCaptain": false,
+    "isWicketkeeper": false,
+    "vector": "https://cricketvectors.akamaized.net/players/org/6ER.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/14D.png",
+    "jerseyCode": "14D",
+    "profileUrl": "https://crex.com/player/niamh-holland-6ER",
+    "teamCode": "ENGW-A"
+  },
+  "emma-jones-6V0": {
+    "id": "emma-jones-6V0",
+    "fullName": "Emma Jones",
+    "shortName": "E Jones",
+    "role": "Batter",
+    "isCaptain": false,
+    "isWicketkeeper": false,
+    "vector": "https://cricketvectors.akamaized.net/players/org/6V0.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/14D.png",
+    "jerseyCode": "14D",
+    "profileUrl": "https://crex.com/player/emma-jones-6V0",
+    "teamCode": "ENGW-A"
+  },
+  "ryana-macdonald-gay-8SN": {
+    "id": "ryana-macdonald-gay-8SN",
+    "fullName": "Ryana MacDonald-Gay",
+    "shortName": "R MacDonald-Gay",
+    "role": "All Rounder",
+    "isCaptain": false,
+    "isWicketkeeper": false,
+    "vector": "https://cricketvectors.akamaized.net/players/org/8SN.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/14D.png",
+    "jerseyCode": "14D",
+    "profileUrl": "https://crex.com/player/ryana-macdonald-gay-8SN",
+    "teamCode": "ENGW-A"
+  },
+  "charis-pavely-A7B": {
+    "id": "charis-pavely-A7B",
+    "fullName": "Charis Pavely",
+    "shortName": "C Pavely",
+    "role": "All Rounder",
+    "isCaptain": false,
+    "isWicketkeeper": false,
+    "vector": "https://cricketvectors.akamaized.net/players/org/A7B.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/14D.png",
+    "jerseyCode": "14D",
+    "profileUrl": "https://crex.com/player/charis-pavely-A7B",
+    "teamCode": "ENGW-A"
+  },
+  "grace-potts-6D6": {
+    "id": "grace-potts-6D6",
+    "fullName": "Grace Potts",
+    "shortName": "G Potts",
+    "role": "Bowler",
+    "isCaptain": false,
+    "isWicketkeeper": false,
+    "vector": "https://cricketvectors.akamaized.net/players/org/6D6.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/14D.png",
+    "jerseyCode": "14D",
+    "profileUrl": "https://crex.com/player/grace-potts-6D6",
+    "teamCode": "ENGW-A"
+  },
+  "jemima-spence-9IA": {
+    "id": "jemima-spence-9IA",
+    "fullName": "Jemima Spence",
+    "shortName": "J Spence",
+    "role": "Batter",
+    "isCaptain": false,
+    "isWicketkeeper": false,
+    "vector": "https://cricketvectors.akamaized.net/players/org/9IA.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/14D.png",
+    "jerseyCode": "14D",
+    "profileUrl": "https://crex.com/player/jemima-spence-9IA",
+    "teamCode": "ENGW-A"
+  },
+  "grace-thompson-GIY": {
+    "id": "grace-thompson-GIY",
+    "fullName": "Grace Thompson",
+    "shortName": "G Thompson",
+    "role": "Bowler",
+    "isCaptain": false,
+    "isWicketkeeper": false,
+    "vector": "https://cricketvectors.akamaized.net/players/org/GIY.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/14D.png",
+    "jerseyCode": "14D",
+    "profileUrl": "https://crex.com/player/grace-thompson-GIY",
+    "teamCode": "ENGW-A"
+  },
+  "mady-villiers-143": {
+    "id": "mady-villiers-143",
+    "fullName": "Mady Villiers",
+    "shortName": "M Villiers",
+    "role": "All Rounder",
+    "isCaptain": false,
+    "isWicketkeeper": false,
+    "vector": "https://cricketvectors.akamaized.net/players/org/143.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/14D.png",
+    "jerseyCode": "14D",
+    "profileUrl": "https://crex.com/player/mady-villiers-143",
+    "teamCode": "ENGW-A"
+  },
+  "isabelle-wong-6CW": {
+    "id": "isabelle-wong-6CW",
+    "fullName": "Isabelle Wong",
+    "shortName": "I Wong",
+    "role": "Bowler",
+    "isCaptain": false,
+    "isWicketkeeper": false,
+    "vector": "https://cricketvectors.akamaized.net/players/org/6CW.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/14D.png",
+    "jerseyCode": "14D",
+    "profileUrl": "https://crex.com/player/isabelle-wong-6CW",
+    "teamCode": "ENGW-A"
+  },
+  "shreyas-iyer-B1": {
+    "id": "shreyas-iyer-B1",
+    "fullName": "Shreyas Iyer",
+    "shortName": "S Iyer",
+    "role": "Batter",
+    "isCaptain": false,
+    "isWicketkeeper": false,
+    "vector": "https://cricketvectors.akamaized.net/players/org/B1.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/GP.png",
+    "jerseyCode": "GP",
+    "profileUrl": "https://crex.com/player/shreyas-iyer-B1",
+    "teamCode": "MUM"
+  },
+  "mohammad-rameez-jr-D02": {
+    "id": "mohammad-rameez-jr-D02",
+    "fullName": "Mohammad Rameez Jr",
+    "shortName": "M R Jr",
+    "role": "All Rounder",
+    "isCaptain": false,
+    "isWicketkeeper": false,
+    "vector": "https://cricketvectors.akamaized.net/players/org/D02.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/61.png",
+    "jerseyCode": "61",
+    "profileUrl": "https://crex.com/player/mohammad-rameez-jr-D02",
+    "teamCode": "LAHW"
+  },
+  "safiullah-khan-QQJ": {
+    "id": "safiullah-khan-QQJ",
+    "fullName": "Safiullah Khan",
+    "shortName": "S Khan",
+    "role": "Bowler",
+    "isCaptain": false,
+    "isWicketkeeper": false,
+    "vector": "https://cricketvectors.akamaized.net/players/org/QQJ.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/test/org/SW.png",
+    "jerseyCode": "SW",
+    "profileUrl": "https://crex.com/player/safiullah-khan-QQJ",
+    "teamCode": "FAIS"
+  },
+  "jacob-basson-KK6": {
+    "id": "jacob-basson-KK6",
+    "fullName": "Jacob Basson",
+    "shortName": "J Basson",
+    "role": "All Rounder",
+    "isCaptain": false,
+    "isWicketkeeper": false,
+    "vector": "https://cricketvectors.akamaized.net/players/org/KK6.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/IE.png",
+    "jerseyCode": "IE",
+    "profileUrl": "https://crex.com/player/jacob-basson-KK6",
+    "teamCode": "SA-A"
+  },
+  "kwena-maphaka-82M": {
+    "id": "kwena-maphaka-82M",
+    "fullName": "Kwena Maphaka",
+    "shortName": "K Maphaka",
+    "role": "Bowler",
+    "isCaptain": false,
+    "isWicketkeeper": false,
+    "vector": "https://cricketvectors.akamaized.net/players/org/82M.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/IE.png",
+    "jerseyCode": "IE",
+    "profileUrl": "https://crex.com/player/kwena-maphaka-82M",
+    "teamCode": "SA-A"
+  },
+  "brydon-carse-1IF": {
+    "id": "brydon-carse-1IF",
+    "fullName": "Brydon Carse",
+    "shortName": "B Carse",
+    "role": "All Rounder",
+    "isCaptain": false,
+    "isWicketkeeper": false,
+    "vector": "https://cricketvectors.akamaized.net/players/org/1IF.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/17V.png",
+    "jerseyCode": "17V",
+    "profileUrl": "https://crex.com/player/brydon-carse-1IF",
+    "teamCode": "ENG-A"
+  },
+  "mason-crane-1HY": {
+    "id": "mason-crane-1HY",
+    "fullName": "Mason Crane",
+    "shortName": "M Crane",
+    "role": "Bowler",
+    "isCaptain": false,
+    "isWicketkeeper": false,
+    "vector": "https://cricketvectors.akamaized.net/players/org/1HY.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/17V.png",
+    "jerseyCode": "17V",
+    "profileUrl": "https://crex.com/player/mason-crane-1HY",
+    "teamCode": "ENG-A"
+  },
+  "adam-finch-1BN": {
+    "id": "adam-finch-1BN",
+    "fullName": "Adam Finch",
+    "shortName": "A Finch",
+    "role": "Bowler",
+    "isCaptain": false,
+    "isWicketkeeper": false,
+    "vector": "https://cricketvectors.akamaized.net/players/org/1BN.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/17V.png",
+    "jerseyCode": "17V",
+    "profileUrl": "https://crex.com/player/adam-finch-1BN",
+    "teamCode": "ENG-A"
+  },
+  "matthew-fisher-1IO": {
+    "id": "matthew-fisher-1IO",
+    "fullName": "Matthew Fisher",
+    "shortName": "M Fisher",
+    "role": "Bowler",
+    "isCaptain": false,
+    "isWicketkeeper": false,
+    "vector": "https://cricketvectors.akamaized.net/players/org/1IO.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/17V.png",
+    "jerseyCode": "17V",
+    "profileUrl": "https://crex.com/player/matthew-fisher-1IO",
+    "teamCode": "ENG-A"
+  },
+  "calvin-harrison-4HB": {
+    "id": "calvin-harrison-4HB",
+    "fullName": "Calvin Harrison",
+    "shortName": "C Harrison",
+    "role": "All Rounder",
+    "isCaptain": false,
+    "isWicketkeeper": false,
+    "vector": "https://cricketvectors.akamaized.net/players/org/4HB.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/17V.png",
+    "jerseyCode": "17V",
+    "profileUrl": "https://crex.com/player/calvin-harrison-4HB",
+    "teamCode": "ENG-A"
+  },
+  "jack-haynes-19M": {
+    "id": "jack-haynes-19M",
+    "fullName": "Jack Haynes",
+    "shortName": "J Haynes",
+    "role": "Batter",
+    "isCaptain": false,
+    "isWicketkeeper": false,
+    "vector": "https://cricketvectors.akamaized.net/players/org/19M.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/17V.png",
+    "jerseyCode": "17V",
+    "profileUrl": "https://crex.com/player/jack-haynes-19M",
+    "teamCode": "ENG-A"
+  },
+  "george-hill-1A4": {
+    "id": "george-hill-1A4",
+    "fullName": "George Hill",
+    "shortName": "G Hill",
+    "role": "All Rounder",
+    "isCaptain": false,
+    "isWicketkeeper": false,
+    "vector": "https://cricketvectors.akamaized.net/players/org/1A4.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/17V.png",
+    "jerseyCode": "17V",
+    "profileUrl": "https://crex.com/player/george-hill-1A4",
+    "teamCode": "ENG-A"
+  },
+  "ben-mayes-KC4": {
+    "id": "ben-mayes-KC4",
+    "fullName": "Ben Mayes",
+    "shortName": "B Mayes",
+    "role": "Batter",
+    "isCaptain": false,
+    "isWicketkeeper": false,
+    "vector": "https://cricketvectors.akamaized.net/players/org/KC4.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/17V.png",
+    "jerseyCode": "17V",
+    "profileUrl": "https://crex.com/player/ben-mayes-KC4",
+    "teamCode": "ENG-A"
+  },
+  "ben-mckinney-B8L": {
+    "id": "ben-mckinney-B8L",
+    "fullName": "Ben McKinney",
+    "shortName": "B McKinney",
+    "role": "Batter",
+    "isCaptain": false,
+    "isWicketkeeper": false,
+    "vector": "https://cricketvectors.akamaized.net/players/org/B8L.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/17V.png",
+    "jerseyCode": "17V",
+    "profileUrl": "https://crex.com/player/ben-mckinney-B8L",
+    "teamCode": "ENG-A"
+  },
+  "ollie-pope-I2": {
+    "id": "ollie-pope-I2",
+    "fullName": "Ollie Pope",
+    "shortName": "O Pope",
+    "role": "Wicket-keeper",
+    "isCaptain": false,
+    "isWicketkeeper": true,
+    "vector": "https://cricketvectors.akamaized.net/players/org/I2.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/17V.png",
+    "jerseyCode": "17V",
+    "profileUrl": "https://crex.com/player/ollie-pope-I2",
+    "teamCode": "ENG-A"
+  },
+  "naavya-sharma-J8P": {
+    "id": "naavya-sharma-J8P",
+    "fullName": "Naavya Sharma",
+    "shortName": "N Sharma",
+    "role": "Bowler",
+    "isCaptain": false,
+    "isWicketkeeper": false,
+    "vector": "https://cricketvectors.akamaized.net/players/org/J8P.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/17V.png",
+    "jerseyCode": "17V",
+    "profileUrl": "https://crex.com/player/naavya-sharma-J8P",
+    "teamCode": "ENG-A"
+  },
+  "ekansh-singh-C20": {
+    "id": "ekansh-singh-C20",
+    "fullName": "Ekansh Singh",
+    "shortName": "E Singh",
+    "role": "All Rounder",
+    "isCaptain": false,
+    "isWicketkeeper": false,
+    "vector": "https://cricketvectors.akamaized.net/players/org/C20.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/17V.png",
+    "jerseyCode": "17V",
+    "profileUrl": "https://crex.com/player/ekansh-singh-C20",
+    "teamCode": "ENG-A"
+  },
+  "quinton-de-kock-92": {
+    "id": "quinton-de-kock-92",
+    "fullName": "Quinton de Kock",
+    "shortName": "Q d Kock",
+    "role": "Wicket-keeper",
+    "isCaptain": false,
+    "isWicketkeeper": true,
+    "vector": "https://cricketvectors.akamaized.net/players/org/92.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/P.png",
+    "jerseyCode": "P",
+    "profileUrl": "https://crex.com/player/quinton-de-kock-92",
+    "teamCode": "SA"
+  },
+  "tanvir-islam-1K6": {
+    "id": "tanvir-islam-1K6",
+    "fullName": "Tanvir Islam",
+    "shortName": "T Islam",
+    "role": "Bowler",
+    "isCaptain": false,
+    "isWicketkeeper": false,
+    "vector": "https://cricketvectors.akamaized.net/players/org/1K6.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/W.png",
+    "jerseyCode": "W",
+    "profileUrl": "https://crex.com/player/tanvir-islam-1K6",
+    "teamCode": "BAN"
+  },
+  "rishad-hossain-1KU": {
+    "id": "rishad-hossain-1KU",
+    "fullName": "Rishad Hossain",
+    "shortName": "R Hossain",
+    "role": "All Rounder",
+    "isCaptain": false,
+    "isWicketkeeper": false,
+    "vector": "https://cricketvectors.akamaized.net/players/org/1KU.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/W.png",
+    "jerseyCode": "W",
+    "profileUrl": "https://crex.com/player/rishad-hossain-1KU",
+    "teamCode": "BAN"
+  },
+  "ava-clive-OA6": {
+    "id": "ava-clive-OA6",
+    "fullName": "Ava Clive",
+    "shortName": "A Clive",
+    "role": "Batter",
+    "isCaptain": false,
+    "isWicketkeeper": false,
+    "vector": "https://cricketvectors.akamaized.net/players/org/OA6.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/NB.png",
+    "jerseyCode": "NB",
+    "profileUrl": "https://crex.com/player/ava-clive-OA6",
+    "teamCode": "ENGWU19"
+  },
+  "vinali-weerappuli-NZX": {
+    "id": "vinali-weerappuli-NZX",
+    "fullName": "Vinali Weerappuli",
+    "shortName": "V Weerappuli",
+    "role": "All Rounder",
+    "isCaptain": false,
+    "isWicketkeeper": false,
+    "vector": "https://cricketvectors.akamaized.net/players/org/NZX.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/NB.png",
+    "jerseyCode": "NB",
+    "profileUrl": "https://crex.com/player/vinali-weerappuli-NZX",
+    "teamCode": "ENGWU19"
+  },
+  "lucy-kate-randle-bissell-I19": {
+    "id": "lucy-kate-randle-bissell-I19",
+    "fullName": "Lucy Kate Randle-Bissell",
+    "shortName": "L K Randle-Bissell",
+    "role": "Bowler",
+    "isCaptain": false,
+    "isWicketkeeper": false,
+    "vector": "https://cricketvectors.akamaized.net/players/org/I19.png",
+    "jersey": "https://cricketvectors.akamaized.net/jersey/limited/org/NB.png",
+    "jerseyCode": "NB",
+    "profileUrl": "https://crex.com/player/lucy-kate-randle-bissell-I19",
+    "teamCode": "ENGWU19"
   }
 }
