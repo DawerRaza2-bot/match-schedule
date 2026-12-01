@@ -1,253 +1,10 @@
 [
   {
-    "id": "1534",
-    "title": "Karachi Region Blues vs Peshawar Region Blue",
-    "dateText": "Tue, 1 Dec 2026",
-    "date": "2026-12-01",
-    "timeText": "4:30 AM",
-    "detailUrl": "https://crex.com/cricket-live-score/karb-vs-prb-21st-first-class-quaid-e-azam-trophy-gold-2026-match-updates-1534",
-    "status": "UPCOMING",
-    "result": "",
-    "teams": [
-      {
-        "code": "Karachi Region Blues",
-        "name": "Karachi Region Blues",
-        "flag": "https://cricketvectors.akamaized.net/Teams/TG.png",
-        "score": "",
-        "overs": ""
-      },
-      {
-        "code": "Peshawar Region Blue",
-        "name": "Peshawar Region Blue",
-        "flag": "https://cricketvectors.akamaized.net/Teams/62.png",
-        "score": "",
-        "overs": ""
-      }
-    ],
-    "source": "CREX"
-  },
-  {
-    "id": "1535",
-    "title": "Lahore Region Whites vs Sialkot Region Blue",
-    "dateText": "Tue, 1 Dec 2026",
-    "date": "2026-12-01",
-    "timeText": "4:30 AM",
-    "detailUrl": "https://crex.com/cricket-live-score/lahw-vs-srb-22nd-first-class-quaid-e-azam-trophy-gold-2026-match-updates-1535",
-    "status": "UPCOMING",
-    "result": "",
-    "teams": [
-      {
-        "code": "Lahore Region Whites",
-        "name": "Lahore Region Whites",
-        "flag": "https://cricketvectors.akamaized.net/Teams/61.png",
-        "score": "",
-        "overs": ""
-      },
-      {
-        "code": "Sialkot Region Blue",
-        "name": "Sialkot Region Blue",
-        "flag": "https://cricketvectors.akamaized.net/Teams/TM.png",
-        "score": "",
-        "overs": ""
-      }
-    ],
-    "source": "CREX"
-  },
-  {
-    "id": "1536",
-    "title": "Faisalabad Region vs Islamabad Region",
-    "dateText": "Tue, 1 Dec 2026",
-    "date": "2026-12-01",
-    "timeText": "4:30 AM",
-    "detailUrl": "https://crex.com/cricket-live-score/fais-vs-islr-23rd-first-class-quaid-e-azam-trophy-gold-2026-match-updates-1536",
-    "status": "UPCOMING",
-    "result": "",
-    "teams": [
-      {
-        "code": "Faisalabad Region",
-        "name": "Faisalabad Region",
-        "flag": "https://cricketvectors.akamaized.net/Teams/SW.png",
-        "score": "",
-        "overs": ""
-      },
-      {
-        "code": "Islamabad Region",
-        "name": "Islamabad Region",
-        "flag": "https://cricketvectors.akamaized.net/Teams/66.png",
-        "score": "",
-        "overs": ""
-      }
-    ],
-    "source": "CREX"
-  },
-  {
-    "id": "1537",
-    "title": "Multan Region vs FATA Region",
-    "dateText": "Tue, 1 Dec 2026",
-    "date": "2026-12-01",
-    "timeText": "4:30 AM",
-    "detailUrl": "https://crex.com/cricket-live-score/fata-vs-mul-24th-first-class-quaid-e-azam-trophy-gold-2026-match-updates-1537",
-    "status": "UPCOMING",
-    "result": "",
-    "teams": [
-      {
-        "code": "Multan Region",
-        "name": "Multan Region",
-        "flag": "https://cricketvectors.akamaized.net/Teams/68.png",
-        "score": "",
-        "overs": ""
-      },
-      {
-        "code": "FATA Region",
-        "name": "FATA Region",
-        "flag": "https://cricketvectors.akamaized.net/Teams/64.png",
-        "score": "",
-        "overs": ""
-      }
-    ],
-    "source": "CREX"
-  },
-  {
-    "id": "128L",
-    "title": "South Africa A vs England A",
-    "dateText": "Tue, 1 Dec 2026",
-    "date": "2026-12-01",
-    "timeText": "7:30 AM",
-    "detailUrl": "https://crex.com/cricket-live-score/eng-a-vs-sa-a-1st-one-day-england-a-tour-of-south-africa-2026-match-updates-128L",
-    "status": "UPCOMING",
-    "result": "",
-    "teams": [
-      {
-        "code": "South Africa A",
-        "name": "South Africa A",
-        "flag": "https://cricketvectors.akamaized.net/Teams/IE.png",
-        "score": "",
-        "overs": ""
-      },
-      {
-        "code": "England A",
-        "name": "England A",
-        "flag": "https://cricketvectors.akamaized.net/Teams/17V.png",
-        "score": "",
-        "overs": ""
-      }
-    ],
-    "source": "CREX"
-  },
-  {
-    "id": "10MB",
-    "title": "South Africa vs Bangladesh",
-    "dateText": "Tue, 1 Dec 2026",
-    "date": "2026-12-01",
-    "timeText": "8:00 AM",
-    "detailUrl": "https://crex.com/cricket-live-score/ban-vs-sa-1st-odi-bangladesh-tour-of-south-africa-2026-match-updates-10MB",
-    "status": "UPCOMING",
-    "result": "",
-    "teams": [
-      {
-        "code": "South Africa",
-        "name": "South Africa",
-        "flag": "https://cricketvectors.akamaized.net/Teams/P.png",
-        "score": "",
-        "overs": ""
-      },
-      {
-        "code": "Bangladesh",
-        "name": "Bangladesh",
-        "flag": "https://cricketvectors.akamaized.net/Teams/W.png",
-        "score": "",
-        "overs": ""
-      }
-    ],
-    "source": "CREX"
-  },
-  {
-    "id": "12Y8",
-    "title": "Melbourne Renegades Women vs Brisbane Heat Women",
-    "dateText": "Tue, 1 Dec 2026",
-    "date": "2026-12-01",
-    "timeText": "8:10 AM",
-    "detailUrl": "https://crex.com/cricket-live-score/bh-w-vs-mlr-w-knockout-womens-big-bash-league-2026-match-updates-12Y8",
-    "status": "UPCOMING",
-    "result": "",
-    "teams": [
-      {
-        "code": "Melbourne Renegades Women",
-        "name": "Melbourne Renegades Women",
-        "flag": "https://cricketvectors.akamaized.net/Teams/4V.png",
-        "score": "",
-        "overs": ""
-      },
-      {
-        "code": "Brisbane Heat Women",
-        "name": "Brisbane Heat Women",
-        "flag": "https://cricketvectors.akamaized.net/Teams/4S.png",
-        "score": "",
-        "overs": ""
-      }
-    ],
-    "source": "CREX"
-  },
-  {
-    "id": "122S",
-    "title": "India U19-Women vs England U19-Women",
-    "dateText": "Tue, 1 Dec 2026",
-    "date": "2026-12-01",
-    "timeText": "12:30 PM",
-    "detailUrl": "https://crex.com/cricket-live-score/engwu19-vs-indwu19-3rd-youth-t20-england-women-u19-tour-of-india-2026-match-updates-122S",
-    "status": "UPCOMING",
-    "result": "",
-    "teams": [
-      {
-        "code": "India U19-Women",
-        "name": "India U19-Women",
-        "flag": "https://cricketvectors.akamaized.net/Teams/NC.png",
-        "score": "",
-        "overs": ""
-      },
-      {
-        "code": "England U19-Women",
-        "name": "England U19-Women",
-        "flag": "https://cricketvectors.akamaized.net/Teams/NB.png",
-        "score": "",
-        "overs": ""
-      }
-    ],
-    "source": "CREX"
-  },
-  {
-    "id": "14S4",
-    "title": "Sharjah Warriorz vs Gulf Giants",
-    "dateText": "Tue, 1 Dec 2026",
-    "date": "2026-12-01",
-    "timeText": "2:30 PM",
-    "detailUrl": "https://crex.com/cricket-live-score/gg-vs-sw-14th-t20-international-league-t20-2026-match-updates-14S4",
-    "status": "UPCOMING",
-    "result": "",
-    "teams": [
-      {
-        "code": "Sharjah Warriorz",
-        "name": "Sharjah Warriorz",
-        "flag": "https://cricketvectors.akamaized.net/Teams/M7.png",
-        "score": "",
-        "overs": ""
-      },
-      {
-        "code": "Gulf Giants",
-        "name": "Gulf Giants",
-        "flag": "https://cricketvectors.akamaized.net/Teams/M5.png",
-        "score": "",
-        "overs": ""
-      }
-    ],
-    "source": "CREX"
-  },
-  {
     "id": "1416",
     "title": "Baroda vs Kerala",
     "dateText": "Wed, 2 Dec 2026",
     "date": "2026-12-02",
-    "timeText": "3:30 AM",
+    "timeText": "5:30 AM",
     "detailUrl": "https://crex.com/cricket-live-score/brd-vs-ker-117th-t20-syed-mushtaq-ali-trophy-elite-2026-match-updates-1416",
     "status": "UPCOMING",
     "result": "",
@@ -290,33 +47,6 @@
         "code": "Andhra",
         "name": "Andhra",
         "flag": "https://cricketvectors.akamaized.net/Teams/GN.png",
-        "score": "",
-        "overs": ""
-      }
-    ],
-    "source": "CREX"
-  },
-  {
-    "id": "1418",
-    "title": "Delhi vs Vidarbha",
-    "dateText": "Wed, 2 Dec 2026",
-    "date": "2026-12-02",
-    "timeText": "8:00 AM",
-    "detailUrl": "https://crex.com/cricket-live-score/del-vs-vid-119th-t20-syed-mushtaq-ali-trophy-elite-2026-match-updates-1418",
-    "status": "UPCOMING",
-    "result": "",
-    "teams": [
-      {
-        "code": "Delhi",
-        "name": "Delhi",
-        "flag": "https://cricketvectors.akamaized.net/Teams/GO.png",
-        "score": "",
-        "overs": ""
-      },
-      {
-        "code": "Vidarbha",
-        "name": "Vidarbha",
-        "flag": "https://cricketvectors.akamaized.net/Teams/GU.png",
         "score": "",
         "overs": ""
       }
@@ -371,6 +101,33 @@
         "code": "Desert Vipers",
         "name": "Desert Vipers",
         "flag": "https://cricketvectors.akamaized.net/Teams/M2.png",
+        "score": "",
+        "overs": ""
+      }
+    ],
+    "source": "CREX"
+  },
+  {
+    "id": "1418",
+    "title": "Delhi vs Vidarbha",
+    "dateText": "Wed, 2 Dec 2026",
+    "date": "2026-12-02",
+    "timeText": "11:00 AM",
+    "detailUrl": "https://crex.com/cricket-live-score/del-vs-vid-119th-t20-syed-mushtaq-ali-trophy-elite-2026-match-updates-1418",
+    "status": "UPCOMING",
+    "result": "",
+    "teams": [
+      {
+        "code": "Delhi",
+        "name": "Delhi",
+        "flag": "https://cricketvectors.akamaized.net/Teams/GO.png",
+        "score": "",
+        "overs": ""
+      },
+      {
+        "code": "Vidarbha",
+        "name": "Vidarbha",
+        "flag": "https://cricketvectors.akamaized.net/Teams/GU.png",
         "score": "",
         "overs": ""
       }
@@ -622,11 +379,11 @@
   },
   {
     "id": "12Y9",
-    "title": "Perth Scorchers Women vs Team 2 (TBC)",
+    "title": "Perth Scorchers Women vs Brisbane Heat Women",
     "dateText": "Thu, 3 Dec 2026",
     "date": "2026-12-03",
     "timeText": "8:10 AM",
-    "detailUrl": "https://crex.com/cricket-live-score/prs-w-vs-tbc-challenger-womens-big-bash-league-2026-match-updates-12Y9",
+    "detailUrl": "https://crex.com/cricket-live-score/bh-w-vs-prs-w-challenger-womens-big-bash-league-2026-match-updates-12Y9",
     "status": "UPCOMING",
     "result": "",
     "teams": [
@@ -638,9 +395,9 @@
         "overs": ""
       },
       {
-        "code": "Team 2 (TBC)",
-        "name": "Team 2 (TBC)",
-        "flag": "https://cricketvectors.akamaized.net/Teams/CA.png",
+        "code": "Brisbane Heat Women",
+        "name": "Brisbane Heat Women",
+        "flag": "https://cricketvectors.akamaized.net/Teams/4S.png",
         "score": "",
         "overs": ""
       }
@@ -668,6 +425,33 @@
         "code": "Muscat Thunders",
         "name": "Muscat Thunders",
         "flag": "https://cricketvectors.akamaized.net/Teams/K0.png",
+        "score": "",
+        "overs": ""
+      }
+    ],
+    "source": "CREX"
+  },
+  {
+    "id": "15DI",
+    "title": "Punjab Titans vs Delhi Royals",
+    "dateText": "Thu, 3 Dec 2026",
+    "date": "2026-12-03",
+    "timeText": "11:00 AM",
+    "detailUrl": "https://crex.com/cricket-live-score/dr-vs-pt-1st-t20-super90-league-2026-match-updates-15DI",
+    "status": "UPCOMING",
+    "result": "",
+    "teams": [
+      {
+        "code": "Punjab Titans",
+        "name": "Punjab Titans",
+        "flag": "https://cricketvectors.akamaized.net/Teams/1LZ.png",
+        "score": "",
+        "overs": ""
+      },
+      {
+        "code": "Delhi Royals",
+        "name": "Delhi Royals",
+        "flag": "https://cricketvectors.akamaized.net/Teams/V0.png",
         "score": "",
         "overs": ""
       }
@@ -776,6 +560,303 @@
         "code": "Majees Titans",
         "name": "Majees Titans",
         "flag": "https://cricketvectors.akamaized.net/Teams/K7.png",
+        "score": "",
+        "overs": ""
+      }
+    ],
+    "source": "CREX"
+  },
+  {
+    "id": "1553",
+    "title": "Nepal vs Italy",
+    "dateText": "Fri, 4 Dec 2026",
+    "date": "2026-12-04",
+    "timeText": "3:15 AM",
+    "detailUrl": "https://crex.com/cricket-live-score/ita-vs-nep-1st-odi-mens-cricket-world-cup-qualifier-playoff-2026-match-updates-1553",
+    "status": "UPCOMING",
+    "result": "",
+    "teams": [
+      {
+        "code": "Nepal",
+        "name": "Nepal",
+        "flag": "https://cricketvectors.akamaized.net/Teams/19.png",
+        "score": "",
+        "overs": ""
+      },
+      {
+        "code": "Italy",
+        "name": "Italy",
+        "flag": "https://cricketvectors.akamaized.net/Teams/IS.png",
+        "score": "",
+        "overs": ""
+      }
+    ],
+    "source": "CREX"
+  },
+  {
+    "id": "1554",
+    "title": "Namibia vs Uganda",
+    "dateText": "Fri, 4 Dec 2026",
+    "date": "2026-12-04",
+    "timeText": "3:15 AM",
+    "detailUrl": "https://crex.com/cricket-live-score/nam-vs-ugn-2nd-odi-mens-cricket-world-cup-qualifier-playoff-2026-match-updates-1554",
+    "status": "UPCOMING",
+    "result": "",
+    "teams": [
+      {
+        "code": "Namibia",
+        "name": "Namibia",
+        "flag": "https://cricketvectors.akamaized.net/Teams/6X.png",
+        "score": "",
+        "overs": ""
+      },
+      {
+        "code": "Uganda",
+        "name": "Uganda",
+        "flag": "https://cricketvectors.akamaized.net/Teams/HO.png",
+        "score": "",
+        "overs": ""
+      }
+    ],
+    "source": "CREX"
+  },
+  {
+    "id": "141A",
+    "title": "Punjab vs Andhra",
+    "dateText": "Fri, 4 Dec 2026",
+    "date": "2026-12-04",
+    "timeText": "3:30 AM",
+    "detailUrl": "https://crex.com/cricket-live-score/andr-vs-pun-121st-t20-syed-mushtaq-ali-trophy-elite-2026-match-updates-141A",
+    "status": "UPCOMING",
+    "result": "",
+    "teams": [
+      {
+        "code": "Punjab",
+        "name": "Punjab",
+        "flag": "https://cricketvectors.akamaized.net/Teams/HC.png",
+        "score": "",
+        "overs": ""
+      },
+      {
+        "code": "Andhra",
+        "name": "Andhra",
+        "flag": "https://cricketvectors.akamaized.net/Teams/GN.png",
+        "score": "",
+        "overs": ""
+      }
+    ],
+    "source": "CREX"
+  },
+  {
+    "id": "141B",
+    "title": "Baroda vs Vidarbha",
+    "dateText": "Fri, 4 Dec 2026",
+    "date": "2026-12-04",
+    "timeText": "5:30 AM",
+    "detailUrl": "https://crex.com/cricket-live-score/brd-vs-vid-122nd-t20-syed-mushtaq-ali-trophy-elite-2026-match-updates-141B",
+    "status": "UPCOMING",
+    "result": "",
+    "teams": [
+      {
+        "code": "Baroda",
+        "name": "Baroda",
+        "flag": "https://cricketvectors.akamaized.net/Teams/GW.png",
+        "score": "",
+        "overs": ""
+      },
+      {
+        "code": "Vidarbha",
+        "name": "Vidarbha",
+        "flag": "https://cricketvectors.akamaized.net/Teams/GU.png",
+        "score": "",
+        "overs": ""
+      }
+    ],
+    "source": "CREX"
+  },
+  {
+    "id": "128M",
+    "title": "South Africa A vs England A",
+    "dateText": "Fri, 4 Dec 2026",
+    "date": "2026-12-04",
+    "timeText": "8:00 AM",
+    "detailUrl": "https://crex.com/cricket-live-score/eng-a-vs-sa-a-2nd-one-day-england-a-tour-of-south-africa-2026-match-updates-128M",
+    "status": "UPCOMING",
+    "result": "",
+    "teams": [
+      {
+        "code": "South Africa A",
+        "name": "South Africa A",
+        "flag": "https://cricketvectors.akamaized.net/Teams/IE.png",
+        "score": "",
+        "overs": ""
+      },
+      {
+        "code": "England A",
+        "name": "England A",
+        "flag": "https://cricketvectors.akamaized.net/Teams/17V.png",
+        "score": "",
+        "overs": ""
+      }
+    ],
+    "source": "CREX"
+  },
+  {
+    "id": "141C",
+    "title": "Rajasthan vs Mumbai",
+    "dateText": "Fri, 4 Dec 2026",
+    "date": "2026-12-04",
+    "timeText": "8:00 AM",
+    "detailUrl": "https://crex.com/cricket-live-score/mum-vs-raj-123rd-t20-syed-mushtaq-ali-trophy-elite-2026-match-updates-141C",
+    "status": "UPCOMING",
+    "result": "",
+    "teams": [
+      {
+        "code": "Rajasthan",
+        "name": "Rajasthan",
+        "flag": "https://cricketvectors.akamaized.net/Teams/GV.png",
+        "score": "",
+        "overs": ""
+      },
+      {
+        "code": "Mumbai",
+        "name": "Mumbai",
+        "flag": "https://cricketvectors.akamaized.net/Teams/GP.png",
+        "score": "",
+        "overs": ""
+      }
+    ],
+    "source": "CREX"
+  },
+  {
+    "id": "15DJ",
+    "title": "Nairobi Lions vs London Giants",
+    "dateText": "Fri, 4 Dec 2026",
+    "date": "2026-12-04",
+    "timeText": "8:00 AM",
+    "detailUrl": "https://crex.com/cricket-live-score/lg-vs-nl-2nd-t20-super90-league-2026-match-updates-15DJ",
+    "status": "UPCOMING",
+    "result": "",
+    "teams": [
+      {
+        "code": "Nairobi Lions",
+        "name": "Nairobi Lions",
+        "flag": "https://cricketvectors.akamaized.net/Teams/1M1.png",
+        "score": "",
+        "overs": ""
+      },
+      {
+        "code": "London Giants",
+        "name": "London Giants",
+        "flag": "https://cricketvectors.akamaized.net/Teams/1M2.png",
+        "score": "",
+        "overs": ""
+      }
+    ],
+    "source": "CREX"
+  },
+  {
+    "id": "141D",
+    "title": "Delhi vs Kerala",
+    "dateText": "Fri, 4 Dec 2026",
+    "date": "2026-12-04",
+    "timeText": "11:00 AM",
+    "detailUrl": "https://crex.com/cricket-live-score/del-vs-ker-124th-t20-syed-mushtaq-ali-trophy-elite-2026-match-updates-141D",
+    "status": "UPCOMING",
+    "result": "",
+    "teams": [
+      {
+        "code": "Delhi",
+        "name": "Delhi",
+        "flag": "https://cricketvectors.akamaized.net/Teams/GO.png",
+        "score": "",
+        "overs": ""
+      },
+      {
+        "code": "Kerala",
+        "name": "Kerala",
+        "flag": "https://cricketvectors.akamaized.net/Teams/GJ.png",
+        "score": "",
+        "overs": ""
+      }
+    ],
+    "source": "CREX"
+  },
+  {
+    "id": "15DK",
+    "title": "Haryana Warriors vs Delhi Royals",
+    "dateText": "Fri, 4 Dec 2026",
+    "date": "2026-12-04",
+    "timeText": "11:00 AM",
+    "detailUrl": "https://crex.com/cricket-live-score/dr-vs-hw-3rd-t20-super90-league-2026-match-updates-15DK",
+    "status": "UPCOMING",
+    "result": "",
+    "teams": [
+      {
+        "code": "Haryana Warriors",
+        "name": "Haryana Warriors",
+        "flag": "https://cricketvectors.akamaized.net/Teams/1M4.png",
+        "score": "",
+        "overs": ""
+      },
+      {
+        "code": "Delhi Royals",
+        "name": "Delhi Royals",
+        "flag": "https://cricketvectors.akamaized.net/Teams/V0.png",
+        "score": "",
+        "overs": ""
+      }
+    ],
+    "source": "CREX"
+  },
+  {
+    "id": "10MC",
+    "title": "South Africa vs Bangladesh",
+    "dateText": "Fri, 4 Dec 2026",
+    "date": "2026-12-04",
+    "timeText": "11:30 AM",
+    "detailUrl": "https://crex.com/cricket-live-score/ban-vs-sa-2nd-odi-bangladesh-tour-of-south-africa-2026-match-updates-10MC",
+    "status": "UPCOMING",
+    "result": "",
+    "teams": [
+      {
+        "code": "South Africa",
+        "name": "South Africa",
+        "flag": "https://cricketvectors.akamaized.net/Teams/P.png",
+        "score": "",
+        "overs": ""
+      },
+      {
+        "code": "Bangladesh",
+        "name": "Bangladesh",
+        "flag": "https://cricketvectors.akamaized.net/Teams/W.png",
+        "score": "",
+        "overs": ""
+      }
+    ],
+    "source": "CREX"
+  },
+  {
+    "id": "14S8",
+    "title": "Sharjah Warriorz vs Desert Vipers",
+    "dateText": "Fri, 4 Dec 2026",
+    "date": "2026-12-04",
+    "timeText": "2:30 PM",
+    "detailUrl": "https://crex.com/cricket-live-score/dv-vs-sw-18th-t20-international-league-t20-2026-match-updates-14S8",
+    "status": "UPCOMING",
+    "result": "",
+    "teams": [
+      {
+        "code": "Sharjah Warriorz",
+        "name": "Sharjah Warriorz",
+        "flag": "https://cricketvectors.akamaized.net/Teams/M7.png",
+        "score": "",
+        "overs": ""
+      },
+      {
+        "code": "Desert Vipers",
+        "name": "Desert Vipers",
+        "flag": "https://cricketvectors.akamaized.net/Teams/M2.png",
         "score": "",
         "overs": ""
       }
