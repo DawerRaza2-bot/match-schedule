@@ -1,539 +1,134 @@
 [
   {
-    "id": "117Y",
-    "title": "AUS vs NZ",
-    "dateText": "Wed, 9 Dec 2026",
-    "date": "2026-12-09",
-    "timeText": "",
-    "detailUrl": "https://crex.com/cricket-live-score/aus-vs-nz-1st-test-new-zealand-tour-of-australia-2026-27-match-updates-117Y",
-    "status": "LIVE",
-    "result": "Live",
-    "teams": [
-      {
-        "code": "AUS",
-        "name": "Australia",
-        "flag": "https://cricketvectors.akamaized.net/Teams/Q.png",
-        "score": "93/2",
-        "overs": "28.0"
-      },
-      {
-        "code": "NZ",
-        "name": "New Zealand",
-        "flag": "https://cricketvectors.akamaized.net/Teams/R.png",
-        "score": "Yet to bat",
-        "overs": ""
-      }
-    ],
-    "source": "CREX"
-  },
-  {
-    "id": "155B",
-    "title": "CAN vs ITA",
-    "dateText": "Wed, 9 Dec 2026",
-    "date": "2026-12-09",
-    "timeText": "",
-    "detailUrl": "https://crex.com/cricket-live-score/can-vs-ita-9th-odi-mens-cricket-world-cup-qualifier-playoff-2026-match-updates-155B",
-    "status": "LIVE",
-    "result": "Live",
-    "teams": [
-      {
-        "code": "CAN",
-        "name": "Canada",
-        "flag": "https://cricketvectors.akamaized.net/Teams/70.png",
-        "score": "71/3",
-        "overs": "16.2"
-      },
-      {
-        "code": "ITA",
-        "name": "Italy",
-        "flag": "https://cricketvectors.akamaized.net/Teams/IS.png",
-        "score": "Yet to bat",
-        "overs": ""
-      }
-    ],
-    "source": "CREX"
-  },
-  {
-    "id": "155C",
-    "title": "JSY vs UGN",
-    "dateText": "Wed, 9 Dec 2026",
-    "date": "2026-12-09",
-    "timeText": "",
-    "detailUrl": "https://crex.com/cricket-live-score/jsy-vs-ugn-10th-odi-mens-cricket-world-cup-qualifier-playoff-2026-match-updates-155C",
-    "status": "LIVE",
-    "result": "Live",
-    "teams": [
-      {
-        "code": "JSY",
-        "name": "Jersey",
-        "flag": "https://cricketvectors.akamaized.net/Teams/6Y.png",
-        "score": "Yet to bat",
-        "overs": ""
-      },
-      {
-        "code": "UGN",
-        "name": "Uganda",
-        "flag": "https://cricketvectors.akamaized.net/Teams/HO.png",
-        "score": "76/1",
-        "overs": "18.2"
-      }
-    ],
-    "source": "CREX"
-  },
-  {
-    "id": "15FT",
-    "title": "THAI vs BHR",
-    "dateText": "Wed, 9 Dec 2026",
-    "date": "2026-12-09",
-    "timeText": "",
-    "detailUrl": "https://crex.com/cricket-live-score/bhr-vs-thai-9th-t20i-gelephu-mens-t20i-series-2026-match-updates-15FT",
-    "status": "LIVE",
-    "result": "Toss Delayed",
-    "teams": [
-      {
-        "code": "THAI",
-        "name": "Thailand",
-        "flag": "https://cricketvectors.akamaized.net/Teams/IP.png",
-        "score": "Yet to bat",
-        "overs": ""
-      },
-      {
-        "code": "BHR",
-        "name": "Bahrain",
-        "flag": "https://cricketvectors.akamaized.net/Teams/PM.png",
-        "score": "Yet to bat",
-        "overs": ""
-      }
-    ],
-    "source": "CREX"
-  },
-  {
-    "id": "158G",
-    "title": "PAK U19 vs ENG U19",
-    "dateText": "Wed, 9 Dec 2026",
-    "date": "2026-12-09",
-    "timeText": "",
-    "detailUrl": "https://crex.com/cricket-live-score/eng-u19-vs-pak-u19-3rd-youth-odi-england-u19-tour-of-pakistan-2026-match-updates-158G",
-    "status": "LIVE",
-    "result": "Live",
-    "teams": [
-      {
-        "code": "PAK U19",
-        "name": "Pakistan U19",
-        "flag": "https://cricketvectors.akamaized.net/Teams/8D.png",
-        "score": "31/0",
-        "overs": "5.2"
-      },
-      {
-        "code": "ENG U19",
-        "name": "England U19",
-        "flag": "https://cricketvectors.akamaized.net/Teams/8P.png",
-        "score": "Yet to bat",
-        "overs": ""
-      }
-    ],
-    "source": "CREX"
-  },
-  {
-    "id": "15FU",
-    "title": "Nepal A vs Maldives",
-    "dateText": "Wed, 9 Dec 2026",
-    "date": "2026-12-09",
-    "timeText": "7:30 AM",
-    "detailUrl": "https://crex.com/cricket-live-score/mdv-vs-nep-a-10th-t20i-gelephu-mens-t20i-series-2026-match-updates-15FU",
-    "status": "UPCOMING",
-    "result": "",
-    "teams": [
-      {
-        "code": "Nepal A",
-        "name": "Nepal A",
-        "flag": "https://cricketvectors.akamaized.net/Teams/1GD.png",
-        "score": "",
-        "overs": ""
-      },
-      {
-        "code": "Maldives",
-        "name": "Maldives",
-        "flag": "https://cricketvectors.akamaized.net/Teams/IQ.png",
-        "score": "",
-        "overs": ""
-      }
-    ],
-    "source": "CREX"
-  },
-  {
-    "id": "15JG",
-    "title": "South Africa XI vs England",
-    "dateText": "Wed, 9 Dec 2026",
-    "date": "2026-12-09",
-    "timeText": "7:30 AM",
-    "detailUrl": "https://crex.com/cricket-live-score/eng-vs-sa-xi-4th-test-england-tour-of-south-africa-2026-27-match-updates-15JG",
-    "status": "UPCOMING",
-    "result": "",
-    "teams": [
-      {
-        "code": "South Africa XI",
-        "name": "South Africa XI",
-        "flag": "https://cricketvectors.akamaized.net/Teams/1MB.png",
-        "score": "",
-        "overs": ""
-      },
-      {
-        "code": "England",
-        "name": "England",
-        "flag": "https://cricketvectors.akamaized.net/Teams/S.png",
-        "score": "",
-        "overs": ""
-      }
-    ],
-    "source": "CREX"
-  },
-  {
-    "id": "146A",
-    "title": "South Africa Women vs India Women",
-    "dateText": "Wed, 9 Dec 2026",
-    "date": "2026-12-09",
-    "timeText": "8:00 AM",
-    "detailUrl": "https://crex.com/cricket-live-score/ind-w-vs-sa-w-only-test-india-women-tour-of-south-africa-2026-match-updates-146A",
-    "status": "UPCOMING",
-    "result": "",
-    "teams": [
-      {
-        "code": "South Africa Women",
-        "name": "South Africa Women",
-        "flag": "https://cricketvectors.akamaized.net/Teams/17.png",
-        "score": "",
-        "overs": ""
-      },
-      {
-        "code": "India Women",
-        "name": "India Women",
-        "flag": "https://cricketvectors.akamaized.net/Teams/16.png",
-        "score": "",
-        "overs": ""
-      }
-    ],
-    "source": "CREX"
-  },
-  {
-    "id": "15CI",
-    "title": "North West Dragons vs Western Province",
-    "dateText": "Wed, 9 Dec 2026",
-    "date": "2026-12-09",
-    "timeText": "8:00 AM",
-    "detailUrl": "https://crex.com/cricket-live-score/nwd-vs-wp-20th-first-class-csa-4-day-series-division-1-2026-27-match-updates-15CI",
-    "status": "UPCOMING",
-    "result": "",
-    "teams": [
-      {
-        "code": "North West Dragons",
-        "name": "North West Dragons",
-        "flag": "https://cricketvectors.akamaized.net/Teams/JE.png",
-        "score": "",
-        "overs": ""
-      },
-      {
-        "code": "Western Province",
-        "name": "Western Province",
-        "flag": "https://cricketvectors.akamaized.net/Teams/J7.png",
-        "score": "",
-        "overs": ""
-      }
-    ],
-    "source": "CREX"
-  },
-  {
-    "id": "15DT",
-    "title": "Punjab Titans vs Eldoret Tigers",
-    "dateText": "Wed, 9 Dec 2026",
-    "date": "2026-12-09",
-    "timeText": "8:30 AM",
-    "detailUrl": "https://crex.com/cricket-live-score/et-vs-pt-12th-match-super-90-league-2026-match-updates-15DT",
-    "status": "UPCOMING",
-    "result": "",
-    "teams": [
-      {
-        "code": "Punjab Titans",
-        "name": "Punjab Titans",
-        "flag": "https://cricketvectors.akamaized.net/Teams/1LZ.png",
-        "score": "",
-        "overs": ""
-      },
-      {
-        "code": "Eldoret Tigers",
-        "name": "Eldoret Tigers",
-        "flag": "https://cricketvectors.akamaized.net/Teams/1M3.png",
-        "score": "",
-        "overs": ""
-      }
-    ],
-    "source": "CREX"
-  },
-  {
-    "id": "15HN",
-    "title": "Singapore vs Uzbekistan",
-    "dateText": "Wed, 9 Dec 2026",
-    "date": "2026-12-09",
-    "timeText": "10:00 AM",
-    "detailUrl": "https://crex.com/cricket-live-score/sin-vs-uzb-1st-t20i-uzbekistan-tour-of-singapore-2026-match-updates-15HN",
-    "status": "UPCOMING",
-    "result": "",
-    "teams": [
-      {
-        "code": "Singapore",
-        "name": "Singapore",
-        "flag": "https://cricketvectors.akamaized.net/Teams/6R.png",
-        "score": "",
-        "overs": ""
-      },
-      {
-        "code": "Uzbekistan",
-        "name": "Uzbekistan",
-        "flag": "https://cricketvectors.akamaized.net/Teams/1JQ.png",
-        "score": "",
-        "overs": ""
-      }
-    ],
-    "source": "CREX"
-  },
-  {
-    "id": "15DU",
-    "title": "Haryana Warriors vs Meru Thunders",
-    "dateText": "Wed, 9 Dec 2026",
-    "date": "2026-12-09",
-    "timeText": "11:30 AM",
-    "detailUrl": "https://crex.com/cricket-live-score/hw-vs-mt-13th-match-super-90-league-2026-match-updates-15DU",
-    "status": "UPCOMING",
-    "result": "",
-    "teams": [
-      {
-        "code": "Haryana Warriors",
-        "name": "Haryana Warriors",
-        "flag": "https://cricketvectors.akamaized.net/Teams/1M4.png",
-        "score": "",
-        "overs": ""
-      },
-      {
-        "code": "Meru Thunders",
-        "name": "Meru Thunders",
-        "flag": "https://cricketvectors.akamaized.net/Teams/1M0.png",
-        "score": "",
-        "overs": ""
-      }
-    ],
-    "source": "CREX"
-  },
-  {
-    "id": "14SE",
-    "title": "Sharjah Warriorz vs Abu Dhabi Knight Riders",
-    "dateText": "Wed, 9 Dec 2026",
-    "date": "2026-12-09",
-    "timeText": "2:30 PM",
-    "detailUrl": "https://crex.com/cricket-live-score/adkr-vs-sw-24th-t20-international-league-t20-2026-match-updates-14SE",
-    "status": "UPCOMING",
-    "result": "",
-    "teams": [
-      {
-        "code": "Sharjah Warriorz",
-        "name": "Sharjah Warriorz",
-        "flag": "https://cricketvectors.akamaized.net/Teams/M7.png",
-        "score": "",
-        "overs": ""
-      },
-      {
-        "code": "Abu Dhabi Knight Riders",
-        "name": "Abu Dhabi Knight Riders",
-        "flag": "https://cricketvectors.akamaized.net/Teams/M3.png",
-        "score": "",
-        "overs": ""
-      }
-    ],
-    "source": "CREX"
-  },
-  {
-    "id": "15J4",
-    "title": "Indonesia vs Cambodia",
-    "dateText": "Thu, 10 Dec 2026",
-    "date": "2026-12-10",
-    "timeText": "1:30 AM",
-    "detailUrl": "https://crex.com/cricket-live-score/cam-vs-idn-1st-t20i-cambodia-tour-of-indonesia-2026-match-updates-15J4",
-    "status": "UPCOMING",
-    "result": "",
-    "teams": [
-      {
-        "code": "Indonesia",
-        "name": "Indonesia",
-        "flag": "https://cricketvectors.akamaized.net/Teams/O4.png",
-        "score": "",
-        "overs": ""
-      },
-      {
-        "code": "Cambodia",
-        "name": "Cambodia",
-        "flag": "https://cricketvectors.akamaized.net/Teams/SY.png",
-        "score": "",
-        "overs": ""
-      }
-    ],
-    "source": "CREX"
-  },
-  {
-    "id": "12K5",
-    "title": "New Zealand Women vs Bangladesh Women",
-    "dateText": "Thu, 10 Dec 2026",
-    "date": "2026-12-10",
-    "timeText": "3:00 AM",
-    "detailUrl": "https://crex.com/cricket-live-score/ban-w-vs-nz-w-1st-t20i-bangladesh-women-tour-of-new-zealand-2026-match-updates-12K5",
-    "status": "UPCOMING",
-    "result": "",
-    "teams": [
-      {
-        "code": "New Zealand Women",
-        "name": "New Zealand Women",
-        "flag": "https://cricketvectors.akamaized.net/Teams/1H.png",
-        "score": "",
-        "overs": ""
-      },
-      {
-        "code": "Bangladesh Women",
-        "name": "Bangladesh Women",
-        "flag": "https://cricketvectors.akamaized.net/Teams/1M.png",
-        "score": "",
-        "overs": ""
-      }
-    ],
-    "source": "CREX"
-  },
-  {
     "id": "1569",
-    "title": "Nepal vs United Arab Emirates",
+    "title": "NEP vs UAE",
     "dateText": "Thu, 10 Dec 2026",
     "date": "2026-12-10",
-    "timeText": "3:15 AM",
+    "timeText": "",
     "detailUrl": "https://crex.com/cricket-live-score/nep-vs-uae-11th-odi-mens-cricket-world-cup-qualifier-playoff-2026-match-updates-1569",
-    "status": "UPCOMING",
-    "result": "",
+    "status": "COMPLETED",
+    "result": "NEP Won 11thODI, WC Qualifier Playoff 2026",
     "teams": [
       {
-        "code": "Nepal",
+        "code": "NEP",
         "name": "Nepal",
         "flag": "https://cricketvectors.akamaized.net/Teams/19.png",
-        "score": "",
-        "overs": ""
+        "score": "141",
+        "overs": "39.2"
       },
       {
-        "code": "United Arab Emirates",
+        "code": "UAE",
         "name": "United Arab Emirates",
         "flag": "https://cricketvectors.akamaized.net/Teams/11.png",
-        "score": "",
-        "overs": ""
+        "score": "77",
+        "overs": "25.3"
       }
     ],
     "source": "CREX"
   },
   {
     "id": "156A",
-    "title": "Kuwait vs Namibia",
+    "title": "KUW vs NAM",
     "dateText": "Thu, 10 Dec 2026",
     "date": "2026-12-10",
-    "timeText": "3:15 AM",
+    "timeText": "",
     "detailUrl": "https://crex.com/cricket-live-score/kuw-vs-nam-12th-odi-mens-cricket-world-cup-qualifier-playoff-2026-match-updates-156A",
-    "status": "UPCOMING",
-    "result": "",
+    "status": "LIVE",
+    "result": "Live",
     "teams": [
       {
-        "code": "Kuwait",
+        "code": "KUW",
         "name": "Kuwait",
         "flag": "https://cricketvectors.akamaized.net/Teams/CC.png",
-        "score": "",
-        "overs": ""
+        "score": "105/4",
+        "overs": "19.2"
       },
       {
-        "code": "Namibia",
+        "code": "NAM",
         "name": "Namibia",
         "flag": "https://cricketvectors.akamaized.net/Teams/6X.png",
-        "score": "",
-        "overs": ""
+        "score": "391/5",
+        "overs": "50.0"
       }
     ],
     "source": "CREX"
   },
   {
     "id": "158R",
-    "title": "Yalla Shabab Giants vs Mustafa Fragrance Strikers",
+    "title": "YSG vs MF",
     "dateText": "Thu, 10 Dec 2026",
     "date": "2026-12-10",
-    "timeText": "6:00 AM",
+    "timeText": "",
     "detailUrl": "https://crex.com/cricket-live-score/mf-vs-ysg-10th-t20-oman-d20-league-2026-match-updates-158R",
-    "status": "UPCOMING",
-    "result": "",
+    "status": "LIVE",
+    "result": "Live",
     "teams": [
       {
-        "code": "Yalla Shabab Giants",
+        "code": "YSG",
         "name": "Yalla Shabab Giants",
         "flag": "https://cricketvectors.akamaized.net/Teams/K5.png",
-        "score": "",
-        "overs": ""
+        "score": "80/1",
+        "overs": "10.2"
       },
       {
-        "code": "Mustafa Fragrance Strikers",
+        "code": "MF",
         "name": "Mustafa Fragrance Strikers",
         "flag": "https://cricketvectors.akamaized.net/Teams/1KX.png",
-        "score": "",
-        "overs": ""
+        "score": "116/7",
+        "overs": "20.0"
       }
     ],
     "source": "CREX"
   },
   {
     "id": "128O",
-    "title": "South Africa A vs England A",
+    "title": "SA-A vs ENG-A",
     "dateText": "Thu, 10 Dec 2026",
     "date": "2026-12-10",
-    "timeText": "8:00 AM",
+    "timeText": "",
     "detailUrl": "https://crex.com/cricket-live-score/eng-a-vs-sa-a-1st-multi-day-england-a-tour-of-south-africa-2026-match-updates-128O",
-    "status": "UPCOMING",
-    "result": "",
+    "status": "LIVE",
+    "result": "Live",
     "teams": [
       {
-        "code": "South Africa A",
+        "code": "SA-A",
         "name": "South Africa A",
         "flag": "https://cricketvectors.akamaized.net/Teams/IE.png",
-        "score": "",
+        "score": "Yet to bat",
         "overs": ""
       },
       {
-        "code": "England A",
+        "code": "ENG-A",
         "name": "England A",
         "flag": "https://cricketvectors.akamaized.net/Teams/17V.png",
-        "score": "",
-        "overs": ""
+        "score": "27/0",
+        "overs": "6.2"
       }
     ],
     "source": "CREX"
   },
   {
     "id": "15CJ",
-    "title": "Lions vs Warriors",
+    "title": "LIO vs WAR",
     "dateText": "Thu, 10 Dec 2026",
     "date": "2026-12-10",
-    "timeText": "8:00 AM",
+    "timeText": "",
     "detailUrl": "https://crex.com/cricket-live-score/lio-vs-war-21st-first-class-csa-4-day-series-division-1-2026-27-match-updates-15CJ",
-    "status": "UPCOMING",
-    "result": "",
+    "status": "LIVE",
+    "result": "Live",
     "teams": [
       {
-        "code": "Lions",
+        "code": "LIO",
         "name": "Lions",
         "flag": "https://cricketvectors.akamaized.net/Teams/6D.png",
-        "score": "",
-        "overs": ""
+        "score": "33/0",
+        "overs": "8.0"
       },
       {
-        "code": "Warriors",
+        "code": "WAR",
         "name": "Warriors",
         "flag": "https://cricketvectors.akamaized.net/Teams/6C.png",
-        "score": "",
+        "score": "Yet to bat",
         "overs": ""
       }
     ],
@@ -541,26 +136,26 @@
   },
   {
     "id": "15DV",
-    "title": "Delhi Royals vs Nairobi Lions",
+    "title": "DR vs NL",
     "dateText": "Thu, 10 Dec 2026",
     "date": "2026-12-10",
-    "timeText": "8:30 AM",
+    "timeText": "",
     "detailUrl": "https://crex.com/cricket-live-score/dr-vs-nl-14th-match-super-90-league-2026-match-updates-15DV",
-    "status": "UPCOMING",
-    "result": "",
+    "status": "LIVE",
+    "result": "Live",
     "teams": [
       {
-        "code": "Delhi Royals",
+        "code": "DR",
         "name": "Delhi Royals",
         "flag": "https://cricketvectors.akamaized.net/Teams/V0.png",
-        "score": "",
-        "overs": ""
+        "score": "19/0",
+        "overs": "1.3"
       },
       {
-        "code": "Nairobi Lions",
+        "code": "NL",
         "name": "Nairobi Lions",
         "flag": "https://cricketvectors.akamaized.net/Teams/1M1.png",
-        "score": "",
+        "score": "Yet to bat",
         "overs": ""
       }
     ],
@@ -1019,6 +614,384 @@
         "code": "MI Emirates",
         "name": "MI Emirates",
         "flag": "https://cricketvectors.akamaized.net/Teams/M6.png",
+        "score": "",
+        "overs": ""
+      }
+    ],
+    "source": "CREX"
+  },
+  {
+    "id": "12K6",
+    "title": "New Zealand Women vs Bangladesh Women",
+    "dateText": "Sat, 12 Dec 2026",
+    "date": "2026-12-12",
+    "timeText": "12:00 AM",
+    "detailUrl": "https://crex.com/cricket-live-score/ban-w-vs-nz-w-2nd-t20i-bangladesh-women-tour-of-new-zealand-2026-match-updates-12K6",
+    "status": "UPCOMING",
+    "result": "",
+    "teams": [
+      {
+        "code": "New Zealand Women",
+        "name": "New Zealand Women",
+        "flag": "https://cricketvectors.akamaized.net/Teams/1H.png",
+        "score": "",
+        "overs": ""
+      },
+      {
+        "code": "Bangladesh Women",
+        "name": "Bangladesh Women",
+        "flag": "https://cricketvectors.akamaized.net/Teams/1M.png",
+        "score": "",
+        "overs": ""
+      }
+    ],
+    "source": "CREX"
+  },
+  {
+    "id": "156B",
+    "title": "Nepal vs Jersey",
+    "dateText": "Sat, 12 Dec 2026",
+    "date": "2026-12-12",
+    "timeText": "3:15 AM",
+    "detailUrl": "https://crex.com/cricket-live-score/jsy-vs-nep-13th-odi-mens-cricket-world-cup-qualifier-playoff-2026-match-updates-156B",
+    "status": "UPCOMING",
+    "result": "",
+    "teams": [
+      {
+        "code": "Nepal",
+        "name": "Nepal",
+        "flag": "https://cricketvectors.akamaized.net/Teams/19.png",
+        "score": "",
+        "overs": ""
+      },
+      {
+        "code": "Jersey",
+        "name": "Jersey",
+        "flag": "https://cricketvectors.akamaized.net/Teams/6Y.png",
+        "score": "",
+        "overs": ""
+      }
+    ],
+    "source": "CREX"
+  },
+  {
+    "id": "156C",
+    "title": "Namibia vs Canada",
+    "dateText": "Sat, 12 Dec 2026",
+    "date": "2026-12-12",
+    "timeText": "3:15 AM",
+    "detailUrl": "https://crex.com/cricket-live-score/can-vs-nam-14th-odi-mens-cricket-world-cup-qualifier-playoff-2026-match-updates-156C",
+    "status": "UPCOMING",
+    "result": "",
+    "teams": [
+      {
+        "code": "Namibia",
+        "name": "Namibia",
+        "flag": "https://cricketvectors.akamaized.net/Teams/6X.png",
+        "score": "",
+        "overs": ""
+      },
+      {
+        "code": "Canada",
+        "name": "Canada",
+        "flag": "https://cricketvectors.akamaized.net/Teams/70.png",
+        "score": "",
+        "overs": ""
+      }
+    ],
+    "source": "CREX"
+  },
+  {
+    "id": "15ES",
+    "title": "United Arab Emirates U19-Women vs Nepal U19-Women",
+    "dateText": "Sat, 12 Dec 2026",
+    "date": "2026-12-12",
+    "timeText": "4:30 AM",
+    "detailUrl": "https://crex.com/cricket-live-score/nepwu19-vs-uaewu19-3rd-youth-t20-womens-u19-asia-cup-2026-match-updates-15ES",
+    "status": "UPCOMING",
+    "result": "",
+    "teams": [
+      {
+        "code": "United Arab Emirates U19-Women",
+        "name": "United Arab Emirates U19-Women",
+        "flag": "https://cricketvectors.akamaized.net/Teams/NG.png",
+        "score": "",
+        "overs": ""
+      },
+      {
+        "code": "Nepal U19-Women",
+        "name": "Nepal U19-Women",
+        "flag": "https://cricketvectors.akamaized.net/Teams/NJ.png",
+        "score": "",
+        "overs": ""
+      }
+    ],
+    "source": "CREX"
+  },
+  {
+    "id": "158U",
+    "title": "Muscat Thunders vs Majees Titans",
+    "dateText": "Sat, 12 Dec 2026",
+    "date": "2026-12-12",
+    "timeText": "6:00 AM",
+    "detailUrl": "https://crex.com/cricket-live-score/mat-vs-mut-13th-t20-oman-d20-league-2026-match-updates-158U",
+    "status": "UPCOMING",
+    "result": "",
+    "teams": [
+      {
+        "code": "Muscat Thunders",
+        "name": "Muscat Thunders",
+        "flag": "https://cricketvectors.akamaized.net/Teams/K0.png",
+        "score": "",
+        "overs": ""
+      },
+      {
+        "code": "Majees Titans",
+        "name": "Majees Titans",
+        "flag": "https://cricketvectors.akamaized.net/Teams/K7.png",
+        "score": "",
+        "overs": ""
+      }
+    ],
+    "source": "CREX"
+  },
+  {
+    "id": "15J1",
+    "title": "Team 1 (TBC) vs Team 2 (TBC)",
+    "dateText": "Sat, 12 Dec 2026",
+    "date": "2026-12-12",
+    "timeText": "7:30 AM",
+    "detailUrl": "https://crex.com/cricket-live-score/tbc-vs-tbc-qualifier-1st-t20i-gelephu-mens-t20i-series-2026-match-updates-15J1",
+    "status": "UPCOMING",
+    "result": "",
+    "teams": [
+      {
+        "code": "Team 1 (TBC)",
+        "name": "Team 1 (TBC)",
+        "flag": "https://cricketvectors.akamaized.net/Teams/N.png",
+        "score": "",
+        "overs": ""
+      },
+      {
+        "code": "Team 2 (TBC)",
+        "name": "Team 2 (TBC)",
+        "flag": "https://cricketvectors.akamaized.net/Teams/CA.png",
+        "score": "",
+        "overs": ""
+      }
+    ],
+    "source": "CREX"
+  },
+  {
+    "id": "15DZ",
+    "title": "Eldoret Tigers vs Nairobi Lions",
+    "dateText": "Sat, 12 Dec 2026",
+    "date": "2026-12-12",
+    "timeText": "8:30 AM",
+    "detailUrl": "https://crex.com/cricket-live-score/et-vs-nl-18th-match-super-90-league-2026-match-updates-15DZ",
+    "status": "UPCOMING",
+    "result": "",
+    "teams": [
+      {
+        "code": "Eldoret Tigers",
+        "name": "Eldoret Tigers",
+        "flag": "https://cricketvectors.akamaized.net/Teams/1M3.png",
+        "score": "",
+        "overs": ""
+      },
+      {
+        "code": "Nairobi Lions",
+        "name": "Nairobi Lions",
+        "flag": "https://cricketvectors.akamaized.net/Teams/1M1.png",
+        "score": "",
+        "overs": ""
+      }
+    ],
+    "source": "CREX"
+  },
+  {
+    "id": "15ET",
+    "title": "Bangladesh U19-Women vs Sri Lanka U19-Women",
+    "dateText": "Sat, 12 Dec 2026",
+    "date": "2026-12-12",
+    "timeText": "9:00 AM",
+    "detailUrl": "https://crex.com/cricket-live-score/banwu19-vs-slwu19-4th-youth-t20-womens-u19-asia-cup-2026-match-updates-15ET",
+    "status": "UPCOMING",
+    "result": "",
+    "teams": [
+      {
+        "code": "Bangladesh U19-Women",
+        "name": "Bangladesh U19-Women",
+        "flag": "https://cricketvectors.akamaized.net/Teams/NS.png",
+        "score": "",
+        "overs": ""
+      },
+      {
+        "code": "Sri Lanka U19-Women",
+        "name": "Sri Lanka U19-Women",
+        "flag": "https://cricketvectors.akamaized.net/Teams/NM.png",
+        "score": "",
+        "overs": ""
+      }
+    ],
+    "source": "CREX"
+  },
+  {
+    "id": "12ZV",
+    "title": "Melbourne Renegades vs Perth Scorchers",
+    "dateText": "Sat, 12 Dec 2026",
+    "date": "2026-12-12",
+    "timeText": "9:10 AM",
+    "detailUrl": "https://crex.com/cricket-live-score/mlr-vs-prs-1st-t20-big-bash-league-2026-27-match-updates-12ZV",
+    "status": "UPCOMING",
+    "result": "",
+    "teams": [
+      {
+        "code": "Melbourne Renegades",
+        "name": "Melbourne Renegades",
+        "flag": "https://cricketvectors.akamaized.net/Teams/4L.png",
+        "score": "",
+        "overs": ""
+      },
+      {
+        "code": "Perth Scorchers",
+        "name": "Perth Scorchers",
+        "flag": "https://cricketvectors.akamaized.net/Teams/4N.png",
+        "score": "",
+        "overs": ""
+      }
+    ],
+    "source": "CREX"
+  },
+  {
+    "id": "158V",
+    "title": "IAS Invincibles vs Yalla Shabab Giants",
+    "dateText": "Sat, 12 Dec 2026",
+    "date": "2026-12-12",
+    "timeText": "10:30 AM",
+    "detailUrl": "https://crex.com/cricket-live-score/iai-vs-ysg-14th-t20-oman-d20-league-2026-match-updates-158V",
+    "status": "UPCOMING",
+    "result": "",
+    "teams": [
+      {
+        "code": "IAS Invincibles",
+        "name": "IAS Invincibles",
+        "flag": "https://cricketvectors.akamaized.net/Teams/K2.png",
+        "score": "",
+        "overs": ""
+      },
+      {
+        "code": "Yalla Shabab Giants",
+        "name": "Yalla Shabab Giants",
+        "flag": "https://cricketvectors.akamaized.net/Teams/K5.png",
+        "score": "",
+        "overs": ""
+      }
+    ],
+    "source": "CREX"
+  },
+  {
+    "id": "15E0",
+    "title": "Delhi Royals vs Meru Thunders",
+    "dateText": "Sat, 12 Dec 2026",
+    "date": "2026-12-12",
+    "timeText": "11:30 AM",
+    "detailUrl": "https://crex.com/cricket-live-score/dr-vs-mt-19th-match-super-90-league-2026-match-updates-15E0",
+    "status": "UPCOMING",
+    "result": "",
+    "teams": [
+      {
+        "code": "Delhi Royals",
+        "name": "Delhi Royals",
+        "flag": "https://cricketvectors.akamaized.net/Teams/V0.png",
+        "score": "",
+        "overs": ""
+      },
+      {
+        "code": "Meru Thunders",
+        "name": "Meru Thunders",
+        "flag": "https://cricketvectors.akamaized.net/Teams/1M0.png",
+        "score": "",
+        "overs": ""
+      }
+    ],
+    "source": "CREX"
+  },
+  {
+    "id": "14SH",
+    "title": "Abu Dhabi Knight Riders vs Desert Vipers",
+    "dateText": "Sat, 12 Dec 2026",
+    "date": "2026-12-12",
+    "timeText": "2:30 PM",
+    "detailUrl": "https://crex.com/cricket-live-score/adkr-vs-dv-27th-t20-international-league-t20-2026-match-updates-14SH",
+    "status": "UPCOMING",
+    "result": "",
+    "teams": [
+      {
+        "code": "Abu Dhabi Knight Riders",
+        "name": "Abu Dhabi Knight Riders",
+        "flag": "https://cricketvectors.akamaized.net/Teams/M3.png",
+        "score": "",
+        "overs": ""
+      },
+      {
+        "code": "Desert Vipers",
+        "name": "Desert Vipers",
+        "flag": "https://cricketvectors.akamaized.net/Teams/M2.png",
+        "score": "",
+        "overs": ""
+      }
+    ],
+    "source": "CREX"
+  },
+  {
+    "id": "158W",
+    "title": "Mustafa Fragrance Strikers vs Royal Oman Stallions",
+    "dateText": "Sat, 12 Dec 2026",
+    "date": "2026-12-12",
+    "timeText": "3:00 PM",
+    "detailUrl": "https://crex.com/cricket-live-score/mf-vs-ros-15th-t20-oman-d20-league-2026-match-updates-158W",
+    "status": "UPCOMING",
+    "result": "",
+    "teams": [
+      {
+        "code": "Mustafa Fragrance Strikers",
+        "name": "Mustafa Fragrance Strikers",
+        "flag": "https://cricketvectors.akamaized.net/Teams/1KX.png",
+        "score": "",
+        "overs": ""
+      },
+      {
+        "code": "Royal Oman Stallions",
+        "name": "Royal Oman Stallions",
+        "flag": "https://cricketvectors.akamaized.net/Teams/K1.png",
+        "score": "",
+        "overs": ""
+      }
+    ],
+    "source": "CREX"
+  },
+  {
+    "id": "10MF",
+    "title": "South Africa vs Bangladesh",
+    "dateText": "Sat, 12 Dec 2026",
+    "date": "2026-12-12",
+    "timeText": "4:00 PM",
+    "detailUrl": "https://crex.com/cricket-live-score/ban-vs-sa-2nd-t20i-bangladesh-tour-of-south-africa-2026-match-updates-10MF",
+    "status": "UPCOMING",
+    "result": "",
+    "teams": [
+      {
+        "code": "South Africa",
+        "name": "South Africa",
+        "flag": "https://cricketvectors.akamaized.net/Teams/P.png",
+        "score": "",
+        "overs": ""
+      },
+      {
+        "code": "Bangladesh",
+        "name": "Bangladesh",
+        "flag": "https://cricketvectors.akamaized.net/Teams/W.png",
         "score": "",
         "overs": ""
       }
