@@ -1,113 +1,5 @@
 [
   {
-    "id": "15Q8",
-    "title": "Indonesia Women vs Philippines Women",
-    "dateText": "Thu, 31 Dec 2026",
-    "date": "2026-12-31",
-    "timeText": "1:30 AM",
-    "detailUrl": "https://crex.com/cricket-live-score/idn-w-vs-phi-w-5th-t20i-philippines-women-tour-of-indonesia-2026-match-updates-15Q8",
-    "status": "UPCOMING",
-    "result": "",
-    "teams": [
-      {
-        "code": "Indonesia Women",
-        "name": "Indonesia Women",
-        "flag": "https://cricketvectors.akamaized.net/Teams/CI.png",
-        "score": "",
-        "overs": ""
-      },
-      {
-        "code": "Philippines Women",
-        "name": "Philippines Women",
-        "flag": "https://cricketvectors.akamaized.net/Teams/16S.png",
-        "score": "",
-        "overs": ""
-      }
-    ],
-    "source": "CREX"
-  },
-  {
-    "id": "15N1",
-    "title": "Citizens Bank vs Fortune",
-    "dateText": "Thu, 31 Dec 2026",
-    "date": "2026-12-31",
-    "timeText": "6:30 AM",
-    "detailUrl": "https://crex.com/cricket-live-score/cib-vs-frt-12th-t20-d3-t20-trophy-2026-27-match-updates-15N1",
-    "status": "UPCOMING",
-    "result": "",
-    "teams": [
-      {
-        "code": "Citizens Bank",
-        "name": "Citizens Bank",
-        "flag": "https://cricketvectors.akamaized.net/Teams/1MG.png",
-        "score": "",
-        "overs": ""
-      },
-      {
-        "code": "Fortune",
-        "name": "Fortune",
-        "flag": "https://cricketvectors.akamaized.net/Teams/1MF.png",
-        "score": "",
-        "overs": ""
-      }
-    ],
-    "source": "CREX"
-  },
-  {
-    "id": "130I",
-    "title": "Adelaide Strikers vs Melbourne Stars",
-    "dateText": "Thu, 31 Dec 2026",
-    "date": "2026-12-31",
-    "timeText": "8:15 AM",
-    "detailUrl": "https://crex.com/cricket-live-score/ads-vs-mls-18th-t20-big-bash-league-2026-27-match-updates-130I",
-    "status": "UPCOMING",
-    "result": "",
-    "teams": [
-      {
-        "code": "Adelaide Strikers",
-        "name": "Adelaide Strikers",
-        "flag": "https://cricketvectors.akamaized.net/Teams/4Q.png",
-        "score": "",
-        "overs": ""
-      },
-      {
-        "code": "Melbourne Stars",
-        "name": "Melbourne Stars",
-        "flag": "https://cricketvectors.akamaized.net/Teams/4M.png",
-        "score": "",
-        "overs": ""
-      }
-    ],
-    "source": "CREX"
-  },
-  {
-    "id": "15N2",
-    "title": "Blue Star vs Acme",
-    "dateText": "Thu, 31 Dec 2026",
-    "date": "2026-12-31",
-    "timeText": "12:00 PM",
-    "detailUrl": "https://crex.com/cricket-live-score/acm-vs-bls-13th-t20-d3-t20-trophy-2026-27-match-updates-15N2",
-    "status": "UPCOMING",
-    "result": "",
-    "teams": [
-      {
-        "code": "Blue Star",
-        "name": "Blue Star",
-        "flag": "https://cricketvectors.akamaized.net/Teams/1MH.png",
-        "score": "",
-        "overs": ""
-      },
-      {
-        "code": "Acme",
-        "name": "Acme",
-        "flag": "https://cricketvectors.akamaized.net/Teams/1MD.png",
-        "score": "",
-        "overs": ""
-      }
-    ],
-    "source": "CREX"
-  },
-  {
     "id": "15PH",
     "title": "SNGPL vs PTV",
     "dateText": "Fri, 1 Jan 2027",
@@ -560,6 +452,303 @@
         "code": "Perth Scorchers",
         "name": "Perth Scorchers",
         "flag": "https://cricketvectors.akamaized.net/Teams/4N.png",
+        "score": "",
+        "overs": ""
+      }
+    ],
+    "source": "CREX"
+  },
+  {
+    "id": "144L",
+    "title": "Punjab vs Andhra",
+    "dateText": "Sun, 3 Jan 2027",
+    "date": "2027-01-03",
+    "timeText": "3:30 AM",
+    "detailUrl": "https://crex.com/cricket-live-score/andr-vs-pun-3rd-qtr-final-vijay-hazare-trophy-elite-2026-27-match-updates-144L",
+    "status": "UPCOMING",
+    "result": "",
+    "teams": [
+      {
+        "code": "Punjab",
+        "name": "Punjab",
+        "flag": "https://cricketvectors.akamaized.net/Teams/HC.png",
+        "score": "",
+        "overs": ""
+      },
+      {
+        "code": "Andhra",
+        "name": "Andhra",
+        "flag": "https://cricketvectors.akamaized.net/Teams/GN.png",
+        "score": "",
+        "overs": ""
+      }
+    ],
+    "source": "CREX"
+  },
+  {
+    "id": "144M",
+    "title": "Karnataka vs Gujarat",
+    "dateText": "Sun, 3 Jan 2027",
+    "date": "2027-01-03",
+    "timeText": "3:30 AM",
+    "detailUrl": "https://crex.com/cricket-live-score/guj-vs-kar-4th-qtr-final-vijay-hazare-trophy-elite-2026-27-match-updates-144M",
+    "status": "UPCOMING",
+    "result": "",
+    "teams": [
+      {
+        "code": "Karnataka",
+        "name": "Karnataka",
+        "flag": "https://cricketvectors.akamaized.net/Teams/H9.png",
+        "score": "",
+        "overs": ""
+      },
+      {
+        "code": "Gujarat",
+        "name": "Gujarat",
+        "flag": "https://cricketvectors.akamaized.net/Teams/GX.png",
+        "score": "",
+        "overs": ""
+      }
+    ],
+    "source": "CREX"
+  },
+  {
+    "id": "15PL",
+    "title": "Kingsmen Academy vs KRL",
+    "dateText": "Sun, 3 Jan 2027",
+    "date": "2027-01-03",
+    "timeText": "4:30 AM",
+    "detailUrl": "https://crex.com/cricket-live-score/ka-vs-krl-13th-list-a-presidents-one-day-cup-2026-27-match-updates-15PL",
+    "status": "UPCOMING",
+    "result": "",
+    "teams": [
+      {
+        "code": "Kingsmen Academy",
+        "name": "Kingsmen Academy",
+        "flag": "https://cricketvectors.akamaized.net/Teams/1L3.png",
+        "score": "",
+        "overs": ""
+      },
+      {
+        "code": "KRL",
+        "name": "KRL",
+        "flag": "https://cricketvectors.akamaized.net/Teams/1L4.png",
+        "score": "",
+        "overs": ""
+      }
+    ],
+    "source": "CREX"
+  },
+  {
+    "id": "15PM",
+    "title": "PTV vs MIT",
+    "dateText": "Sun, 3 Jan 2027",
+    "date": "2027-01-03",
+    "timeText": "4:30 AM",
+    "detailUrl": "https://crex.com/cricket-live-score/mit-vs-ptv-14th-list-a-presidents-one-day-cup-2026-27-match-updates-15PM",
+    "status": "UPCOMING",
+    "result": "",
+    "teams": [
+      {
+        "code": "PTV",
+        "name": "PTV",
+        "flag": "https://cricketvectors.akamaized.net/Teams/1L0.png",
+        "score": "",
+        "overs": ""
+      },
+      {
+        "code": "MIT",
+        "name": "MIT",
+        "flag": "https://cricketvectors.akamaized.net/Teams/1L2.png",
+        "score": "",
+        "overs": ""
+      }
+    ],
+    "source": "CREX"
+  },
+  {
+    "id": "15PN",
+    "title": "Ghani vs SNGPL",
+    "dateText": "Sun, 3 Jan 2027",
+    "date": "2027-01-03",
+    "timeText": "4:30 AM",
+    "detailUrl": "https://crex.com/cricket-live-score/gha-vs-sng-15th-list-a-presidents-one-day-cup-2026-27-match-updates-15PN",
+    "status": "UPCOMING",
+    "result": "",
+    "teams": [
+      {
+        "code": "Ghani",
+        "name": "Ghani",
+        "flag": "https://cricketvectors.akamaized.net/Teams/1KY.png",
+        "score": "",
+        "overs": ""
+      },
+      {
+        "code": "SNGPL",
+        "name": "SNGPL",
+        "flag": "https://cricketvectors.akamaized.net/Teams/1KZ.png",
+        "score": "",
+        "overs": ""
+      }
+    ],
+    "source": "CREX"
+  },
+  {
+    "id": "15PO",
+    "title": "SBP vs OGDCL",
+    "dateText": "Sun, 3 Jan 2027",
+    "date": "2027-01-03",
+    "timeText": "4:30 AM",
+    "detailUrl": "https://crex.com/cricket-live-score/ogd-vs-sbp-16th-list-a-presidents-one-day-cup-2026-27-match-updates-15PO",
+    "status": "UPCOMING",
+    "result": "",
+    "teams": [
+      {
+        "code": "SBP",
+        "name": "SBP",
+        "flag": "https://cricketvectors.akamaized.net/Teams/1L1.png",
+        "score": "",
+        "overs": ""
+      },
+      {
+        "code": "OGDCL",
+        "name": "OGDCL",
+        "flag": "https://cricketvectors.akamaized.net/Teams/1L5.png",
+        "score": "",
+        "overs": ""
+      }
+    ],
+    "source": "CREX"
+  },
+  {
+    "id": "15N5",
+    "title": "Team 1 (TBC) vs Team 2 (TBC)",
+    "dateText": "Sun, 3 Jan 2027",
+    "date": "2027-01-03",
+    "timeText": "6:30 AM",
+    "detailUrl": "https://crex.com/cricket-live-score/tbc-vs-tbc-eliminator-1-d3-t20-trophy-2026-27-match-updates-15N5",
+    "status": "UPCOMING",
+    "result": "",
+    "teams": [
+      {
+        "code": "Team 1 (TBC)",
+        "name": "Team 1 (TBC)",
+        "flag": "https://cricketvectors.akamaized.net/Teams/N.png",
+        "score": "",
+        "overs": ""
+      },
+      {
+        "code": "Team 2 (TBC)",
+        "name": "Team 2 (TBC)",
+        "flag": "https://cricketvectors.akamaized.net/Teams/CA.png",
+        "score": "",
+        "overs": ""
+      }
+    ],
+    "source": "CREX"
+  },
+  {
+    "id": "130M",
+    "title": "Sydney Sixers vs Adelaide Strikers",
+    "dateText": "Sun, 3 Jan 2027",
+    "date": "2027-01-03",
+    "timeText": "8:15 AM",
+    "detailUrl": "https://crex.com/cricket-live-score/ads-vs-sys-22nd-t20-big-bash-league-2026-27-match-updates-130M",
+    "status": "UPCOMING",
+    "result": "",
+    "teams": [
+      {
+        "code": "Sydney Sixers",
+        "name": "Sydney Sixers",
+        "flag": "https://cricketvectors.akamaized.net/Teams/4O.png",
+        "score": "",
+        "overs": ""
+      },
+      {
+        "code": "Adelaide Strikers",
+        "name": "Adelaide Strikers",
+        "flag": "https://cricketvectors.akamaized.net/Teams/4Q.png",
+        "score": "",
+        "overs": ""
+      }
+    ],
+    "source": "CREX"
+  },
+  {
+    "id": "10MJ",
+    "title": "South Africa vs England",
+    "dateText": "Sun, 3 Jan 2027",
+    "date": "2027-01-03",
+    "timeText": "8:30 AM",
+    "detailUrl": "https://crex.com/cricket-live-score/eng-vs-sa-3rd-test-england-tour-of-south-africa-2026-27-match-updates-10MJ",
+    "status": "UPCOMING",
+    "result": "",
+    "teams": [
+      {
+        "code": "South Africa",
+        "name": "South Africa",
+        "flag": "https://cricketvectors.akamaized.net/Teams/P.png",
+        "score": "",
+        "overs": ""
+      },
+      {
+        "code": "England",
+        "name": "England",
+        "flag": "https://cricketvectors.akamaized.net/Teams/S.png",
+        "score": "",
+        "overs": ""
+      }
+    ],
+    "source": "CREX"
+  },
+  {
+    "id": "11AW",
+    "title": "India vs Zimbabwe",
+    "dateText": "Sun, 3 Jan 2027",
+    "date": "2027-01-03",
+    "timeText": "8:30 AM",
+    "detailUrl": "https://crex.com/cricket-live-score/ind-vs-zim-1st-odi-zimbabwe-tour-of-india-2027-match-updates-11AW",
+    "status": "UPCOMING",
+    "result": "",
+    "teams": [
+      {
+        "code": "India",
+        "name": "India",
+        "flag": "https://cricketvectors.akamaized.net/Teams/O.png",
+        "score": "",
+        "overs": ""
+      },
+      {
+        "code": "Zimbabwe",
+        "name": "Zimbabwe",
+        "flag": "https://cricketvectors.akamaized.net/Teams/X.png",
+        "score": "",
+        "overs": ""
+      }
+    ],
+    "source": "CREX"
+  },
+  {
+    "id": "15N6",
+    "title": "Team 1 (TBC) vs Team 2 (TBC)",
+    "dateText": "Sun, 3 Jan 2027",
+    "date": "2027-01-03",
+    "timeText": "12:00 PM",
+    "detailUrl": "https://crex.com/cricket-live-score/tbc-vs-tbc-qualifier-1-d3-t20-trophy-2026-27-match-updates-15N6",
+    "status": "UPCOMING",
+    "result": "",
+    "teams": [
+      {
+        "code": "Team 1 (TBC)",
+        "name": "Team 1 (TBC)",
+        "flag": "https://cricketvectors.akamaized.net/Teams/N.png",
+        "score": "",
+        "overs": ""
+      },
+      {
+        "code": "Team 2 (TBC)",
+        "name": "Team 2 (TBC)",
+        "flag": "https://cricketvectors.akamaized.net/Teams/CA.png",
         "score": "",
         "overs": ""
       }
